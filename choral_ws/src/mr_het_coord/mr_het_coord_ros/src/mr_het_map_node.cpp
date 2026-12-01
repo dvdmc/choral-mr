@@ -79,6 +79,13 @@ void MRMapNode::pubTimerCallback()
     {
         return;
     }
+    // Keep the update pending until someone listens: a message published
+    // before the subscriber of the VRP node is matched is lost (volatile
+    // QoS), and the VRP node would wait forever.
+    if (pub_map_->get_subscription_count() == 0)
+    {
+        return;
+    }
     updated_ = false;
     nav_msgs::msg::OccupancyGrid msg = createMapMsg(*map_, this->now());
     pub_map_->publish(msg);

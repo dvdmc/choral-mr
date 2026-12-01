@@ -27,3 +27,10 @@
     # These values would be determined experimentally or from manufacturer data
     gamma_collision: 10.0 # Controls the decay rate. Prob is very low at 1m
     d_05_collision: 0.4 # Distance at which the rate is 0.5 (high accident likelihood). We set it to 0.1m
+
+    # Evaluation only (geometry-only safety metrics, does not affect planning).
+    # Distance travelled by aerial robots with obstacle clearance below these
+    # thresholds [m] is reported. Values <= 0 use the defaults:
+    # threshold = d_05_collision, threshold_2 = 2 * d_05_collision
+    eval_clearance_threshold: -1.0
+    eval_clearance_threshold_2: -1.0

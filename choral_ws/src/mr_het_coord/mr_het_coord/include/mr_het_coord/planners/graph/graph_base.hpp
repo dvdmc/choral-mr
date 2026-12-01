@@ -19,10 +19,13 @@ struct BaseGraphNode {
   int id;
   float x, y;
 
-  // Custom hash function for BaseGraphNode pointers
+  // Custom hash function for BaseGraphNode pointers. Hashes the node id (as
+  // the equality below does) instead of the memory address, so the iteration
+  // order of the neighbor sets, and hence the roadmap paths, do not depend on
+  // memory allocation and are reproducible across runs.
   struct BaseGraphNodeHash {
     std::size_t operator()(Ptr const& node) const {
-      return std::hash<BaseGraphNode*>()(node.get());
+      return std::hash<int>()(node->id);
     }
   };
 

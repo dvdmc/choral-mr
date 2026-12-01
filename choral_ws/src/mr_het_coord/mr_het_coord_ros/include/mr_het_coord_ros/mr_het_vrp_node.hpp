@@ -31,6 +31,13 @@ struct ResultExp {
   std::vector<float> route_cost_traversability;
   std::vector<float> route_cost_collision;
   std::vector<float> route_cost_safety;
+  // Model-independent (geometry-only) safety metrics [m], see
+  // BasePlanner::computeRouteGeometryMetrics
+  std::vector<float> route_difficult_terrain_dist;
+  std::vector<float> route_min_clearance;
+  std::vector<float> route_mean_clearance;
+  std::vector<float> route_close_dist_th1;
+  std::vector<float> route_close_dist_th2;
 };
 
 class MRVRPNode : public rclcpp::Node {
@@ -50,6 +57,10 @@ class MRVRPNode : public rclcpp::Node {
   std::vector<std::string> agent_types_str_;
   std::vector<AgentType> agent_types_;
   float step_size_;
+  float path_sample_step_ = 0.0f;  // See BasePlanner::setSampleStep (0: map resolution)
+  // Integrated accident rates of the last het. cost matrices, reused by the
+  // risk budget (one integration per path)
+  VRPSolver::RateMatrices rates_;
   float safety_distance_;
   std::string map_name_;
   float cost_scaling_;
@@ -57,13 +68,35 @@ class MRVRPNode : public rclcpp::Node {
   float lambda_bad_trav_;
   float gamma_collision_;
   float d_05_collision_;
+  // Clearance thresholds [m] for the geometry-only "distance with clearance
+  // below threshold" metric (params eval_clearance_threshold{,_2}; <= 0 means
+  // default: d_05_collision and 2 * d_05_collision respectively)
+  float eval_clearance_th1_;
+  float eval_clearance_th2_;
   int solver_seconds_;
   bool fixed_random_seed_;
+  // Budgets for the Het. method: "two" (time and risk budgets per robot, the
+  // formulation of the paper) or "none" (min-max objective without budgets).
+  // Per platform type: time budget [s] (<= 0 -> automatic) and min. success
+  // probability.
+  std::string budget_mode_;
+  double time_budget_aerial_s_;
+  double time_budget_ground_s_;
+  int phase1_max_seconds_ = 0;  // BudgetParams::phase1_max_seconds
+  double task_marker_scale_ = 0.015;  // task label size, fraction of the map width
+  double time_budget_slack_;  // Slack s of the automatic time budget
+  double min_success_prob_aerial_;
+  double min_success_prob_ground_;
+  // Shut down the node after the experiments (batch runs)
+  bool exit_when_done_;
+  // Run the Hom. method (set false when only Het. variants are evaluated)
+  bool run_hom_;
   int rnd_seed_;
   std::mt19937 rng_;
   int64_t experiment_id_;
 
   std::string paths_filename_;
+  std::string plan_filename_{"none"};
   std::string results_path_;
   std::string tasks_filename_;
   std::vector<double> depot_position_;
@@ -114,6 +147,10 @@ class MRVRPNode : public rclcpp::Node {
                 bool is_use_het, bool publish);
 
   void logResultsCSV(const ResultExp &result) const;
+
+  // Team worst-case summary (one row per experiment/method) written to
+  // results_team.csv and printed to the console
+  void logTeamSummary(const ResultExp &result) const;
 };
 
 #endif

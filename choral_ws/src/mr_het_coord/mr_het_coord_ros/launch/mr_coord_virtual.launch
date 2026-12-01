@@ -1,15 +1,46 @@
 <launch>
     <arg name="map" description="Map name for the configuration file"/>
     <arg name="num_agents" description="Number of agents for the configuration file"/>
+    <arg name="budget_mode" default="two" description="Budgets for Het.: two (time and risk budgets per robot) or none (min-max objective only)"/>
+    <arg name="min_success_prob" default="0.9" description="Minimum success probability per robot"/>
+    <arg name="results_path" default="/root/results/" description="Folder for the results"/>
+    <arg name="exit_when_done" default="false" description="Shut down after the experiments (batch runs)"/>
+    <arg name="time_budget_slack" default="3.0" description="Slack s of the automatic time budget"/>
+    <arg name="phase1_max_seconds" default="0" description="Upper bound on phase 1 of the budget search [s] (0: half of the solver time)"/>
+    <arg name="task_marker_scale" default="0.015" description="Task label size, as a fraction of the map width"/>
+    <arg name="run_hom" default="true" description="Also solve the Hom. method"/>
+    <arg name="cost_scaling_override" default="-1.0" description="If >= 0, replaces alpha (cost_scaling) of the map config"/>
+    <arg name="lambda_bad_trav_override" default="-1.0" description="If >= 0, replaces lambda_bad_trav of the map config"/>
+    <arg name="d_05_collision_override" default="-1.0" description="If >= 0, replaces d_05_collision of the map config"/>
+    <arg name="lambda_good_trav_override" default="-1.0" description="If >= 0, replaces lambda_good_trav of the map config"/>
+    <arg name="solver_seconds_override" default="-1" description="If > 0, replaces solver_seconds of the agents config (split in two phases in the budget modes)"/>
+    <arg name="plan_filename" default="none" description="If set, shows this saved plan (plan_*.json) without solving"/>
 
     <node name="mr_het_vrp_node" pkg="mr_het_coord_ros" exec="mr_het_vrp_node" output="screen" on_exit="shutdown">
         <param from="$(find-pkg-share mr_het_coord_ros)/config/config_$(var map).yml"/>
         <param from="$(find-pkg-share mr_het_coord_ros)/config/config_$(var num_agents)agents.yml"/>
+        <param name="budget_mode" value="$(var budget_mode)"/>
+        <param name="min_success_prob_aerial" value="$(var min_success_prob)"/>
+        <param name="min_success_prob_ground" value="$(var min_success_prob)"/>
+        <param name="results_path" value="$(var results_path)"/>
+        <param name="exit_when_done" value="$(var exit_when_done)"/>
+        <param name="time_budget_slack" value="$(var time_budget_slack)"/>
+        <param name="phase1_max_seconds" value="$(var phase1_max_seconds)"/>
+        <param name="task_marker_scale" value="$(var task_marker_scale)"/>
+        <param name="run_hom" value="$(var run_hom)"/>
+        <param name="cost_scaling_override" value="$(var cost_scaling_override)"/>
+        <param name="lambda_bad_trav_override" value="$(var lambda_bad_trav_override)"/>
+        <param name="d_05_collision_override" value="$(var d_05_collision_override)"/>
+        <param name="lambda_good_trav_override" value="$(var lambda_good_trav_override)"/>
+        <param name="solver_seconds_override" value="$(var solver_seconds_override)"/>
+        <param name="plan_filename" value="$(var plan_filename)"/>
         <remap from="/grid_map_in" to="/grid_map_out"/>
     </node>
 
     <node name="mr_het_map_node" pkg="mr_het_coord_ros" exec="mr_het_map_node" output="screen">
         <param from="$(find-pkg-share mr_het_coord_ros)/config/config_$(var map).yml"/>
         <param from="$(find-pkg-share mr_het_coord_ros)/config/config_$(var num_agents)agents.yml"/>
+        <!-- Republish every second (to subscribers only), so late subscribers such as RViz also get the map -->
+        <param name="pub_updates_only" value="false"/>
     </node>
 </launch>

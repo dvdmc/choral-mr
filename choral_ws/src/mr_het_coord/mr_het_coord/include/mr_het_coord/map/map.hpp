@@ -6,6 +6,7 @@
 #include <limits>
 #include <queue>
 #include <sstream>
+#include <stdexcept>
 #include <string>
 #include <vector>
 #include <math.h>
@@ -28,6 +29,8 @@ inline AgentType stringToAgentType(std::string agent_type)
   {
     return AgentType::GROUND;
   }
+  throw std::invalid_argument("Unknown agent type '" + agent_type +
+                              "'. Expected AERIAL or GROUND.");
 }
 
 inline std::string agentTypeToString(AgentType agent_type)
@@ -283,10 +286,11 @@ public:
         // Values in a occupancy gridmap go from 0 to 100 and high means more occ. prob
         // Since we paint free space in white, we need to invert it and make it go from 100 to 0
         grid_map[i][j] = 100 - (pixel * 100) / 255;
-        if (pixel == TRAVERSABILITY_VALUE)
+        // TRAVERSABILITY_VALUE is an occupancy value (gray 125 -> 51), so it is
+        // compared with the converted value, as in computeTraversability()
+        if (grid_map[i][j] == TRAVERSABILITY_VALUE)
         {
           // This indicates bad traversability
-          std::cout << "Bad traversability: " << pixel << std::endl;
           grid_map_terrain[i][j] = 1;
         }
       }

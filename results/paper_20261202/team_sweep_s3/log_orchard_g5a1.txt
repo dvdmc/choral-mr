@@ -1,0 +1,932 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-02-12-04-13-361825-fox-30122
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [mr_het_vrp_node-1]: process started with pid [30125]
+[INFO] [mr_het_map_node-2]: process started with pid [30126]
+[mr_het_map_node-2] [INFO] [1796213053.484103172] [mr_het_map_node]: Loading map from file: /root/choral_ws/src/mr_het_coord/maps/orchard.pgm
+[mr_het_map_node-2] Opening file: /root/choral_ws/src/mr_het_coord/maps/orchard.pgm
+[mr_het_map_node-2] Width: 977, Height: 527
+[mr_het_map_node-2] Width m: 24.425, Height m: 13.175
+[mr_het_vrp_node-1] [WARN] [1796213053.495124786] [mr_het_vrp_node]: solver_seconds overridden to 120
+[mr_het_vrp_node-1] [INFO] [1796213053.495695528] [mr_het_vrp_node]: ------------------VRP Node Parameters-----------------
+[mr_het_vrp_node-1] [INFO] [1796213053.495836178] [mr_het_vrp_node]: Num vehicles: 6
+[mr_het_vrp_node-1] [INFO] [1796213053.495842398] [mr_het_vrp_node]: Velocities: 
+[mr_het_vrp_node-1] [INFO] [1796213053.495845698] [mr_het_vrp_node]: 1.00 
+[mr_het_vrp_node-1] [INFO] [1796213053.495849908] [mr_het_vrp_node]: 0.50 
+[mr_het_vrp_node-1] [INFO] [1796213053.495853478] [mr_het_vrp_node]: 0.50 
+[mr_het_vrp_node-1] [INFO] [1796213053.495856468] [mr_het_vrp_node]: 0.50 
+[mr_het_vrp_node-1] [INFO] [1796213053.495859438] [mr_het_vrp_node]: 0.50 
+[mr_het_vrp_node-1] [INFO] [1796213053.495862458] [mr_het_vrp_node]: 0.50 
+[mr_het_vrp_node-1] [INFO] [1796213053.495865468] [mr_het_vrp_node]: Agent types: 
+[mr_het_vrp_node-1] [INFO] [1796213053.495868308] [mr_het_vrp_node]: 0 
+[mr_het_vrp_node-1] [INFO] [1796213053.495871438] [mr_het_vrp_node]: 1 
+[mr_het_vrp_node-1] [INFO] [1796213053.495874328] [mr_het_vrp_node]: 1 
+[mr_het_vrp_node-1] [INFO] [1796213053.495877048] [mr_het_vrp_node]: 1 
+[mr_het_vrp_node-1] [INFO] [1796213053.495879788] [mr_het_vrp_node]: 1 
+[mr_het_vrp_node-1] [INFO] [1796213053.495882498] [mr_het_vrp_node]: 1 
+[mr_het_vrp_node-1] [INFO] [1796213053.495885328] [mr_het_vrp_node]: Step size: 0.50
+[mr_het_vrp_node-1] [INFO] [1796213053.495888578] [mr_het_vrp_node]: Path sample step: 0.000 m (0: map resolution)
+[mr_het_vrp_node-1] [INFO] [1796213053.495892048] [mr_het_vrp_node]: Safety distance: 0.40
+[mr_het_vrp_node-1] [INFO] [1796213053.495895228] [mr_het_vrp_node]: Map name: orchard
+[mr_het_vrp_node-1] [INFO] [1796213053.495898318] [mr_het_vrp_node]: Paths filename: none
+[mr_het_vrp_node-1] [INFO] [1796213053.495901388] [mr_het_vrp_node]: Results path: /root/results/revision/paper_main2/team_sweep_s3/
+[mr_het_vrp_node-1] [INFO] [1796213053.495904448] [mr_het_vrp_node]: Tasks filename: none
+[mr_het_vrp_node-1] [INFO] [1796213053.495907348] [mr_het_vrp_node]: Depot position: 
+[mr_het_vrp_node-1] [INFO] [1796213053.495910238] [mr_het_vrp_node]: None
+[mr_het_vrp_node-1] [INFO] [1796213053.495913088] [mr_het_vrp_node]: Cost scaling: 3.00
+[mr_het_vrp_node-1] [INFO] [1796213053.495918968] [mr_het_vrp_node]: Lambda good trav: 0.00
+[mr_het_vrp_node-1] [INFO] [1796213053.495922408] [mr_het_vrp_node]: Lambda bad trav: 0.05
+[mr_het_vrp_node-1] [INFO] [1796213053.495925458] [mr_het_vrp_node]: Gamma collision: 10.00
+[mr_het_vrp_node-1] [INFO] [1796213053.495929248] [mr_het_vrp_node]: D_05 collision: 0.25
+[mr_het_vrp_node-1] [INFO] [1796213053.495932308] [mr_het_vrp_node]: Eval clearance thresholds: 0.250, 0.500 m
+[mr_het_vrp_node-1] [INFO] [1796213053.495935898] [mr_het_vrp_node]: Solver seconds: 120
+[mr_het_vrp_node-1] [INFO] [1796213053.495939188] [mr_het_vrp_node]: -----------------------------------------------------
+[mr_het_vrp_node-1] [INFO] [1796213053.495942758] [mr_het_vrp_node]: Random seed: 42
+[mr_het_vrp_node-1] [INFO] [1796213053.496061719] [mr_het_vrp_node]: Saved run configuration to /root/results/revision/paper_main2/team_sweep_s3/config_orchard_6agents_1796213053495942558.json
+[mr_het_vrp_node-1] [INFO] [1796213053.501721051] [mr_het_vrp_node]: Waiting for map to be published on /grid_map_out
+[mr_het_map_node-2] SDF computed!
+[mr_het_map_node-2] [INFO] [1796213053.513292716] [mr_het_map_node]: Map size: 977x527
+[mr_het_vrp_node-1] [INFO] [1796213054.001912640] [mr_het_vrp_node]: Waiting for map to be published on /grid_map_out
+[mr_het_vrp_node-1] [INFO] [1796213054.502452488] [mr_het_vrp_node]: Waiting for map to be published on /grid_map_out
+[mr_het_vrp_node-1] [INFO] [1796213055.003004396] [mr_het_vrp_node]: Waiting for map to be published on /grid_map_out
+[mr_het_vrp_node-1] [INFO] [1796213055.003722527] [mr_het_vrp_node]: Map received
+[mr_het_vrp_node-1] SDF computed!
+[mr_het_vrp_node-1] [INFO] [1796213055.516301658] [mr_het_vrp_node]: Found 110 tasks
+[mr_het_vrp_node-1] [INFO] [1796213055.516333059] [mr_het_vrp_node]: Running PRM
+[mr_het_vrp_node-1] Checking connected components
+[mr_het_vrp_node-1] Found 1 components.
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] [INFO] [1796213055.613139448] [mr_het_vrp_node]: TIMING prm_ms 96.802 (110 tasks with depot)
+[mr_het_vrp_node-1] [INFO] [1796213055.613408759] [mr_het_vrp_node]: Accident integrals sampled every 0.025 m
+[mr_het_vrp_node-1] [INFO] [1796213055.613517299] [mr_het_vrp_node]: Generating paths
+[mr_het_vrp_node-1] Start distances
+[mr_het_vrp_node-1] [INFO] [1796213055.809642534] [mr_het_vrp_node]: TIMING dist_ms 196.022
+[mr_het_vrp_node-1] [WARN] [1796213055.809986845] [mr_het_vrp_node]: Time taken for computing paths: 196 ms
+[mr_het_vrp_node-1] [WARN] [1796213055.810136095] [mr_het_vrp_node]: Saving path to file: /root/mr_het_ws/paths/orchard.json
+[mr_het_vrp_node-1] [INFO] [1796213055.833000645] [mr_het_vrp_node]: Running EXP: hetVRP
+[mr_het_vrp_node-1] [INFO] [1796213055.975751635] [mr_het_vrp_node]: TIMING het_cost_ms 139.462
+[mr_het_vrp_node-1] [INFO] [1796213055.975910215] [mr_het_vrp_node]: TIMING hazard_ms 0.110
+[mr_het_vrp_node-1] VRP with het:
+[mr_het_vrp_node-1] Max Span with budgets (two)
+[mr_het_vrp_node-1] Automatic time budget: nearest-neighbour tour 192.022 m, balanced time 54.8635 s, slack 3
+[mr_het_vrp_node-1] Vehicle 0: time budget 164.591 s (automatic), min success probability 0.9
+[mr_het_vrp_node-1] Vehicle 1: time budget 164.591 s (automatic), min success probability 0.9
+[mr_het_vrp_node-1] Vehicle 2: time budget 164.591 s (automatic), min success probability 0.9
+[mr_het_vrp_node-1] Vehicle 3: time budget 164.591 s (automatic), min success probability 0.9
+[mr_het_vrp_node-1] Vehicle 4: time budget 164.591 s (automatic), min success probability 0.9
+[mr_het_vrp_node-1] Vehicle 5: time budget 164.591 s (automatic), min success probability 0.9
+[mr_het_vrp_node-1] BUDGET lower bound: the team needs at least 0.844826 time budgets and 0.103103 risk budgets (it has 6)
+[mr_het_vrp_node-1] BUDGET reachability: every task can be reached within the budgets of some vehicle
+[mr_het_vrp_node-1] BUDGET conflicts: 2 tasks need one vehicle each (it has 6)
+[mr_het_vrp_node-1] BUDGET search two_phase: phase 1 up to 60 s
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0061767 obj=278252709052
+[mr_het_vrp_node-1] SEARCH phase1 t=0.00692151 obj=278212264898
+[mr_het_vrp_node-1] SEARCH phase1 t=0.00811376 obj=278212169459
+[mr_het_vrp_node-1] SEARCH phase1 t=0.00903906 obj=269899981550
+[mr_het_vrp_node-1] SEARCH phase1 t=0.009737 obj=255370635186
+[mr_het_vrp_node-1] SEARCH phase1 t=0.010365 obj=247241275217
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0109863 obj=225373253375
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0126458 obj=225362920724
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0132718 obj=225330504973
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0139347 obj=225299393810
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0146343 obj=217251699572
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0152981 obj=214677571488
+[mr_het_vrp_node-1] SEARCH phase1 t=0.015901 obj=211573696063
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0165079 obj=208729276606
+[mr_het_vrp_node-1] SEARCH phase1 t=0.017119 obj=195304602329
+[mr_het_vrp_node-1] SEARCH phase1 t=0.01773 obj=195218575244
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0183966 obj=187872588191
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0190093 obj=186992314936
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0196373 obj=180903758276
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0203841 obj=167476799240
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0220039 obj=139188954194
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0235048 obj=138107391701
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0242193 obj=138073372271
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0248327 obj=138044268247
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0254578 obj=138036350081
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0260718 obj=138030832473
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0266854 obj=138009055940
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0272981 obj=137983063574
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0279032 obj=137953458512
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0285152 obj=137935998280
+[mr_het_vrp_node-1] SEARCH phase1 t=0.029126 obj=137917835564
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0297281 obj=137914424486
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0303403 obj=137908303918
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0309472 obj=137869666308
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0315509 obj=137852205702
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0321527 obj=137852007749
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0327493 obj=137832941939
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0333574 obj=137771321486
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0339563 obj=137756569863
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0345615 obj=137741818549
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0351661 obj=137734395689
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0357735 obj=137730182439
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0363859 obj=137724665091
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0369903 obj=137724466802
+[mr_het_vrp_node-1] SEARCH phase1 t=0.037599 obj=137715637486
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0382064 obj=137628324556
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0388053 obj=137587979987
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0394085 obj=137530774497
+[mr_het_vrp_node-1] SEARCH phase1 t=0.040005 obj=137494645103
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0406108 obj=137455806159
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0412207 obj=137407734003
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0418201 obj=137385855625
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0425828 obj=137336080847
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0431983 obj=137333675757
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0447026 obj=137327650057
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0454919 obj=137318672363
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0464527 obj=137296090557
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0472939 obj=137261566933
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0490389 obj=135391082006
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0497567 obj=116551304680
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0508726 obj=116533149134
+[mr_het_vrp_node-1] SEARCH phase1 t=0.053597 obj=116528291378
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0543671 obj=116523050602
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0549669 obj=116509691580
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0555738 obj=116488009806
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0561835 obj=116444648866
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0572354 obj=116392875976
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0581317 obj=116360039270
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0592494 obj=116359740642
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0597935 obj=110215833342
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0604248 obj=105854894604
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0611492 obj=102295292530
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0617618 obj=102256237842
+[mr_het_vrp_node-1] SEARCH phase1 t=0.062377 obj=102102984266
+[mr_het_vrp_node-1] SEARCH phase1 t=0.062985 obj=102038945922
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0635943 obj=92876902400
+[mr_het_vrp_node-1] SEARCH phase1 t=0.064283 obj=84438235063
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0649535 obj=84390135059
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0655673 obj=76363816531
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0666672 obj=76363416515
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0678333 obj=76361316433
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0685004 obj=76360916421
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0694205 obj=76359816375
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0702853 obj=76359816374
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0711963 obj=76357116268
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0719112 obj=76344815808
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0725214 obj=76331415308
+[mr_het_vrp_node-1] SEARCH phase1 t=0.073352 obj=76329415230
+[mr_het_vrp_node-1] SEARCH phase1 t=0.074032 obj=76307914422
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0749002 obj=76293513878
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0757334 obj=76285013518
+[mr_het_vrp_node-1] SEARCH phase1 t=0.076606 obj=68412909565
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0772157 obj=66672406624
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0778202 obj=66501108288
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0784396 obj=62596106494
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0791419 obj=61473505948
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0797963 obj=54106400418
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0804177 obj=53881999335
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0812181 obj=53829131691
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0823231 obj=51638881656
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0844458 obj=51167859246
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0852497 obj=51164182307
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0862992 obj=51126093482
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0881745 obj=51099992881
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0905445 obj=50923810884
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0911674 obj=49733321340
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0917766 obj=49680521192
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0923978 obj=49672572616
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0930559 obj=46420437978
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0938329 obj=46404176570
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0944505 obj=46404169702
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0950572 obj=46241053501
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0957888 obj=46226002597
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0968587 obj=46197595335
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0974871 obj=46135259298
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0982312 obj=45992520160
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0989411 obj=45982181376
+[mr_het_vrp_node-1] SEARCH phase1 t=0.0995548 obj=45957186638
+[mr_het_vrp_node-1] SEARCH phase1 t=0.100185 obj=45957186436
+[mr_het_vrp_node-1] SEARCH phase1 t=0.101042 obj=45872566670
+[mr_het_vrp_node-1] SEARCH phase1 t=0.102467 obj=45872366266
+[mr_het_vrp_node-1] SEARCH phase1 t=0.103211 obj=45872366064
+[mr_het_vrp_node-1] SEARCH phase1 t=0.103819 obj=45844259812
+[mr_het_vrp_node-1] SEARCH phase1 t=0.106422 obj=45825690122
+[mr_het_vrp_node-1] SEARCH phase1 t=0.106993 obj=45822779012
+[mr_het_vrp_node-1] SEARCH phase1 t=0.10788 obj=45805613968
+[mr_het_vrp_node-1] SEARCH phase1 t=0.108802 obj=45787445490
+[mr_het_vrp_node-1] SEARCH phase1 t=0.109413 obj=45700013336
+[mr_het_vrp_node-1] SEARCH phase1 t=0.110029 obj=45665980648
+[mr_het_vrp_node-1] SEARCH phase1 t=0.110634 obj=45594487544
+[mr_het_vrp_node-1] SEARCH phase1 t=0.111248 obj=45591253174
+[mr_het_vrp_node-1] SEARCH phase1 t=0.111853 obj=45589611452
+[mr_het_vrp_node-1] SEARCH phase1 t=0.112492 obj=45381119218
+[mr_het_vrp_node-1] SEARCH phase1 t=0.113109 obj=45377642782
+[mr_het_vrp_node-1] SEARCH phase1 t=0.113777 obj=45342952230
+[mr_het_vrp_node-1] SEARCH phase1 t=0.114409 obj=45112118037
+[mr_het_vrp_node-1] SEARCH phase1 t=0.116763 obj=45103783057
+[mr_het_vrp_node-1] SEARCH phase1 t=0.117396 obj=32400789021
+[mr_het_vrp_node-1] SEARCH phase1 t=0.118724 obj=32400787999
+[mr_het_vrp_node-1] SEARCH phase1 t=0.122829 obj=32400787465
+[mr_het_vrp_node-1] SEARCH phase1 t=0.123699 obj=32400787455
+[mr_het_vrp_node-1] SEARCH phase1 t=0.124475 obj=32400786743
+[mr_het_vrp_node-1] SEARCH phase1 t=0.125638 obj=32391221093
+[mr_het_vrp_node-1] SEARCH phase1 t=0.126408 obj=32346497555
+[mr_het_vrp_node-1] SEARCH phase1 t=0.127124 obj=30197384852
+[mr_het_vrp_node-1] SEARCH phase1 t=0.127734 obj=30192435314
+[mr_het_vrp_node-1] SEARCH phase1 t=0.128346 obj=30184467484
+[mr_het_vrp_node-1] SEARCH phase1 t=0.129238 obj=30184367451
+[mr_het_vrp_node-1] SEARCH phase1 t=0.129851 obj=30178625143
+[mr_het_vrp_node-1] SEARCH phase1 t=0.130791 obj=30178324947
+[mr_het_vrp_node-1] SEARCH phase1 t=0.131839 obj=30174321911
+[mr_het_vrp_node-1] SEARCH phase1 t=0.13253 obj=30172020205
+[mr_het_vrp_node-1] SEARCH phase1 t=0.133761 obj=30170018713
+[mr_het_vrp_node-1] SEARCH phase1 t=0.134447 obj=29977128828
+[mr_het_vrp_node-1] SEARCH phase1 t=0.13523 obj=29971824856
+[mr_het_vrp_node-1] SEARCH phase1 t=0.135846 obj=25089716201
+[mr_het_vrp_node-1] SEARCH phase1 t=0.137102 obj=15772767984
+[mr_het_vrp_node-1] SEARCH phase1 t=0.137865 obj=11627657104
+[mr_het_vrp_node-1] SEARCH phase1 t=0.139036 obj=11627653720
+[mr_het_vrp_node-1] SEARCH phase1 t=0.140124 obj=11589253195
+[mr_het_vrp_node-1] SEARCH phase1 t=0.141243 obj=11588945305
+[mr_het_vrp_node-1] SEARCH phase1 t=0.142064 obj=11339302975
+[mr_het_vrp_node-1] SEARCH phase1 t=0.143934 obj=10630803887
+[mr_het_vrp_node-1] SEARCH phase1 t=0.145663 obj=10583232653
+[mr_het_vrp_node-1] SEARCH phase1 t=0.153169 obj=10583232299
+[mr_het_vrp_node-1] SEARCH phase1 t=0.154254 obj=10583232239
+[mr_het_vrp_node-1] SEARCH phase1 t=0.155124 obj=10583232231
+[mr_het_vrp_node-1] SEARCH phase1 t=0.156406 obj=10583232229
+[mr_het_vrp_node-1] SEARCH phase1 t=0.158447 obj=10583232201
+[mr_het_vrp_node-1] SEARCH phase1 t=0.159532 obj=10407630403
+[mr_het_vrp_node-1] SEARCH phase1 t=0.16043 obj=9780730190
+[mr_het_vrp_node-1] SEARCH phase1 t=0.161038 obj=9570128810
+[mr_het_vrp_node-1] SEARCH phase1 t=0.161948 obj=9066625983
+[mr_het_vrp_node-1] SEARCH phase1 t=0.162561 obj=9066525781
+[mr_het_vrp_node-1] SEARCH phase1 t=0.163271 obj=8784174628
+[mr_het_vrp_node-1] SEARCH phase1 t=0.164286 obj=8633189876
+[mr_het_vrp_node-1] SEARCH phase1 t=0.165553 obj=8614299975
+[mr_het_vrp_node-1] SEARCH phase1 t=0.166193 obj=8601096773
+[mr_het_vrp_node-1] SEARCH phase1 t=0.166918 obj=8596297475
+[mr_het_vrp_node-1] SEARCH phase1 t=0.16754 obj=8573303069
+[mr_het_vrp_node-1] SEARCH phase1 t=0.168893 obj=8525974943
+[mr_het_vrp_node-1] SEARCH phase1 t=0.169902 obj=6405181543
+[mr_het_vrp_node-1] SEARCH phase1 t=0.172386 obj=6359308824
+[mr_het_vrp_node-1] SEARCH phase1 t=0.173305 obj=6170808843
+[mr_het_vrp_node-1] SEARCH phase1 t=0.174047 obj=6166604117
+[mr_het_vrp_node-1] SEARCH phase1 t=0.174674 obj=6146209738
+[mr_het_vrp_node-1] SEARCH phase1 t=0.175342 obj=6109594405
+[mr_het_vrp_node-1] SEARCH phase1 t=0.176651 obj=4312563410
+[mr_het_vrp_node-1] SEARCH phase1 t=0.177682 obj=4283432987
+[mr_het_vrp_node-1] SEARCH phase1 t=0.178364 obj=4273950364
+[mr_het_vrp_node-1] SEARCH phase1 t=0.180066 obj=4273790582
+[mr_het_vrp_node-1] SEARCH phase1 t=0.186994 obj=4273757454
+[mr_het_vrp_node-1] SEARCH phase1 t=0.192736 obj=4273685138
+[mr_het_vrp_node-1] SEARCH phase1 t=0.194046 obj=4273673218
+[mr_het_vrp_node-1] SEARCH phase1 t=0.194771 obj=4273666194
+[mr_het_vrp_node-1] SEARCH phase1 t=0.195729 obj=4273654882
+[mr_het_vrp_node-1] SEARCH phase1 t=0.197251 obj=4273451194
+[mr_het_vrp_node-1] SEARCH phase1 t=0.198625 obj=4273451144
+[mr_het_vrp_node-1] SEARCH phase1 t=0.19958 obj=4273450944
+[mr_het_vrp_node-1] SEARCH phase1 t=0.200454 obj=4273450062
+[mr_het_vrp_node-1] SEARCH phase1 t=0.203421 obj=4273449780
+[mr_het_vrp_node-1] SEARCH phase1 t=0.209208 obj=3355540307
+[mr_het_vrp_node-1] SEARCH phase1 t=0.211498 obj=3355540273
+[mr_het_vrp_node-1] SEARCH phase1 t=0.21253 obj=3355537515
+[mr_het_vrp_node-1] SEARCH phase1 t=0.213142 obj=3355535219
+[mr_het_vrp_node-1] SEARCH phase1 t=0.217702 obj=3355530221
+[mr_het_vrp_node-1] SEARCH phase1 t=0.218936 obj=3355530141
+[mr_het_vrp_node-1] SEARCH phase1 t=0.220781 obj=1310330580
+[mr_het_vrp_node-1] SEARCH phase1 t=0.221403 obj=1310326466
+[mr_het_vrp_node-1] SEARCH phase1 t=0.222329 obj=1238911086
+[mr_het_vrp_node-1] SEARCH phase1 t=0.225711 obj=1238910478
+[mr_het_vrp_node-1] SEARCH phase1 t=0.228615 obj=1238908402
+[mr_het_vrp_node-1] SEARCH phase1 t=0.233441 obj=1238875660
+[mr_het_vrp_node-1] SEARCH phase1 t=0.263905 obj=1238875090
+[mr_het_vrp_node-1] SEARCH phase1 t=0.269618 obj=1238874716
+[mr_het_vrp_node-1] SEARCH phase1 t=0.270331 obj=1238873476
+[mr_het_vrp_node-1] SEARCH phase1 t=0.273983 obj=1238872866
+[mr_het_vrp_node-1] SEARCH phase1 t=0.275793 obj=847070924
+[mr_het_vrp_node-1] SEARCH phase1 t=0.27642 obj=562471697
+[mr_het_vrp_node-1] SEARCH phase1 t=0.277363 obj=6261216
+[mr_het_vrp_node-1] SEARCH phase1 t=0.278038 obj=6261120
+[mr_het_vrp_node-1] SEARCH phase1 t=0.278859 obj=6260347
+[mr_het_vrp_node-1] SEARCH phase1 t=0.279531 obj=6257780
+[mr_het_vrp_node-1] SEARCH phase1 t=0.280339 obj=6257551
+[mr_het_vrp_node-1] SEARCH phase1 t=0.280942 obj=6257248
+[mr_het_vrp_node-1] SEARCH phase1 t=0.281741 obj=6256343
+[mr_het_vrp_node-1] SEARCH phase1 t=0.283087 obj=6256117
+[mr_het_vrp_node-1] SEARCH phase1 t=0.286629 obj=6255308
+[mr_het_vrp_node-1] SEARCH phase1 t=0.288166 obj=6254239
+[mr_het_vrp_node-1] SEARCH phase1 t=0.288784 obj=6252980
+[mr_het_vrp_node-1] SEARCH phase1 t=0.289666 obj=6252925
+[mr_het_vrp_node-1] SEARCH phase1 t=0.292523 obj=6229923
+[mr_het_vrp_node-1] SEARCH phase1 t=0.293299 obj=6215415
+[mr_het_vrp_node-1] SEARCH phase1 t=0.293932 obj=6196002
+[mr_het_vrp_node-1] SEARCH phase1 t=0.294548 obj=6189003
+[mr_het_vrp_node-1] SEARCH phase1 t=0.295158 obj=6112740
+[mr_het_vrp_node-1] SEARCH phase1 t=0.295774 obj=6079895
+[mr_het_vrp_node-1] SEARCH phase1 t=0.300151 obj=6079881
+[mr_het_vrp_node-1] SEARCH phase1 t=0.300997 obj=6079113
+[mr_het_vrp_node-1] SEARCH phase1 t=0.301604 obj=6079025
+[mr_het_vrp_node-1] SEARCH phase1 t=0.302269 obj=6078543
+[mr_het_vrp_node-1] SEARCH phase1 t=0.302874 obj=6078007
+[mr_het_vrp_node-1] SEARCH phase1 t=0.305118 obj=6077805
+[mr_het_vrp_node-1] SEARCH phase1 t=0.306517 obj=6077237
+[mr_het_vrp_node-1] SEARCH phase1 t=0.310312 obj=6075544
+[mr_het_vrp_node-1] SEARCH phase1 t=0.310995 obj=6074366
+[mr_het_vrp_node-1] SEARCH phase1 t=0.311601 obj=6072077
+[mr_het_vrp_node-1] SEARCH phase1 t=0.312202 obj=6071681
+[mr_het_vrp_node-1] SEARCH phase1 t=0.313982 obj=6067779
+[mr_het_vrp_node-1] SEARCH phase1 t=0.315544 obj=6045632
+[mr_het_vrp_node-1] SEARCH phase1 t=0.319089 obj=6045630
+[mr_het_vrp_node-1] SEARCH phase1 t=0.319793 obj=6007245
+[mr_het_vrp_node-1] SEARCH phase1 t=0.320419 obj=6004242
+[mr_het_vrp_node-1] SEARCH phase1 t=0.321167 obj=5989680
+[mr_het_vrp_node-1] SEARCH phase1 t=0.32178 obj=5989260
+[mr_het_vrp_node-1] SEARCH phase1 t=0.322807 obj=5943024
+[mr_het_vrp_node-1] SEARCH phase1 t=0.327547 obj=5942696
+[mr_het_vrp_node-1] SEARCH phase1 t=0.328172 obj=5942624
+[mr_het_vrp_node-1] SEARCH phase1 t=0.32904 obj=5941948
+[mr_het_vrp_node-1] SEARCH phase1 t=0.330252 obj=5941945
+[mr_het_vrp_node-1] SEARCH phase1 t=0.331801 obj=5941403
+[mr_het_vrp_node-1] SEARCH phase1 t=0.33387 obj=5941386
+[mr_het_vrp_node-1] SEARCH phase1 t=0.334948 obj=5940797
+[mr_het_vrp_node-1] SEARCH phase1 t=0.337785 obj=5939992
+[mr_het_vrp_node-1] SEARCH phase1 t=0.339568 obj=5939494
+[mr_het_vrp_node-1] SEARCH phase1 t=0.341722 obj=5939394
+[mr_het_vrp_node-1] SEARCH phase1 t=0.343346 obj=5938759
+[mr_het_vrp_node-1] SEARCH phase1 t=0.344153 obj=5936958
+[mr_het_vrp_node-1] SEARCH phase1 t=0.344766 obj=5936387
+[mr_het_vrp_node-1] SEARCH phase1 t=0.346479 obj=5935808
+[mr_het_vrp_node-1] SEARCH phase1 t=0.347194 obj=5859334
+[mr_het_vrp_node-1] SEARCH phase1 t=0.350269 obj=5859126
+[mr_het_vrp_node-1] SEARCH phase1 t=0.351666 obj=5858068
+[mr_het_vrp_node-1] SEARCH phase1 t=0.352346 obj=5857188
+[mr_het_vrp_node-1] SEARCH phase1 t=0.35304 obj=5856084
+[mr_het_vrp_node-1] SEARCH phase1 t=0.353731 obj=5855326
+[mr_het_vrp_node-1] SEARCH phase1 t=0.356828 obj=5854680
+[mr_het_vrp_node-1] SEARCH phase1 t=0.361181 obj=5853686
+[mr_het_vrp_node-1] SEARCH phase1 t=0.362155 obj=5852640
+[mr_het_vrp_node-1] SEARCH phase1 t=0.363068 obj=5852468
+[mr_het_vrp_node-1] SEARCH phase1 t=0.365583 obj=5851875
+[mr_het_vrp_node-1] SEARCH phase1 t=0.367463 obj=5735175
+[mr_het_vrp_node-1] SEARCH phase1 t=0.368185 obj=5688906
+[mr_het_vrp_node-1] SEARCH phase1 t=0.370514 obj=5688728
+[mr_het_vrp_node-1] SEARCH phase1 t=0.371292 obj=5648932
+[mr_het_vrp_node-1] SEARCH phase1 t=0.376359 obj=5648850
+[mr_het_vrp_node-1] SEARCH phase1 t=0.377104 obj=5648204
+[mr_het_vrp_node-1] SEARCH phase1 t=0.379394 obj=5647308
+[mr_het_vrp_node-1] SEARCH phase1 t=0.380489 obj=5647072
+[mr_het_vrp_node-1] SEARCH phase1 t=0.382106 obj=5646900
+[mr_het_vrp_node-1] SEARCH phase1 t=0.387926 obj=5646881
+[mr_het_vrp_node-1] SEARCH phase1 t=0.389107 obj=5646833
+[mr_het_vrp_node-1] SEARCH phase1 t=0.389809 obj=5646435
+[mr_het_vrp_node-1] SEARCH phase1 t=0.39094 obj=5645704
+[mr_het_vrp_node-1] SEARCH phase1 t=0.394273 obj=5600248
+[mr_het_vrp_node-1] SEARCH phase1 t=0.398681 obj=5599622
+[mr_het_vrp_node-1] SEARCH phase1 t=0.399389 obj=5598056
+[mr_het_vrp_node-1] SEARCH phase1 t=0.400116 obj=5596212
+[mr_het_vrp_node-1] SEARCH phase1 t=0.403017 obj=5596012
+[mr_het_vrp_node-1] SEARCH phase1 t=0.403493 obj=5595812
+[mr_het_vrp_node-1] SEARCH phase1 t=0.404559 obj=5595586
+[mr_het_vrp_node-1] SEARCH phase1 t=0.405528 obj=5595432
+[mr_het_vrp_node-1] SEARCH phase1 t=0.406147 obj=5595374
+[mr_het_vrp_node-1] SEARCH phase1 t=0.412526 obj=5594795
+[mr_het_vrp_node-1] SEARCH phase1 t=0.413387 obj=5553832
+[mr_het_vrp_node-1] SEARCH phase1 t=0.41408 obj=5538091
+[mr_het_vrp_node-1] SEARCH phase1 t=0.417796 obj=5407581
+[mr_het_vrp_node-1] SEARCH phase1 t=0.41852 obj=5407217
+[mr_het_vrp_node-1] SEARCH phase1 t=0.419355 obj=5402297
+[mr_het_vrp_node-1] SEARCH phase1 t=0.427619 obj=5402205
+[mr_het_vrp_node-1] SEARCH phase1 t=0.430743 obj=5401060
+[mr_het_vrp_node-1] SEARCH phase1 t=0.431483 obj=5400215
+[mr_het_vrp_node-1] SEARCH phase1 t=0.433003 obj=5399798
+[mr_het_vrp_node-1] SEARCH phase1 t=0.433626 obj=5399250
+[mr_het_vrp_node-1] SEARCH phase1 t=0.434329 obj=5398593
+[mr_het_vrp_node-1] SEARCH phase1 t=0.439583 obj=5398572
+[mr_het_vrp_node-1] SEARCH phase1 t=0.440887 obj=5398170
+[mr_het_vrp_node-1] SEARCH phase1 t=0.441642 obj=5398053
+[mr_het_vrp_node-1] SEARCH phase1 t=0.44231 obj=5397015
+[mr_het_vrp_node-1] SEARCH phase1 t=0.444142 obj=5396364
+[mr_het_vrp_node-1] SEARCH phase1 t=0.444788 obj=5395199
+[mr_het_vrp_node-1] SEARCH phase1 t=0.446869 obj=5381390
+[mr_het_vrp_node-1] SEARCH phase1 t=0.450402 obj=5380840
+[mr_het_vrp_node-1] SEARCH phase1 t=0.46025 obj=5380261
+[mr_het_vrp_node-1] SEARCH phase1 t=0.461289 obj=5256868
+[mr_het_vrp_node-1] SEARCH phase1 t=0.462104 obj=5256736
+[mr_het_vrp_node-1] SEARCH phase1 t=0.462867 obj=5256143
+[mr_het_vrp_node-1] SEARCH phase1 t=0.464965 obj=5243892
+[mr_het_vrp_node-1] SEARCH phase1 t=0.467114 obj=5243692
+[mr_het_vrp_node-1] SEARCH phase1 t=0.467599 obj=5243490
+[mr_het_vrp_node-1] SEARCH phase1 t=0.473264 obj=5243478
+[mr_het_vrp_node-1] SEARCH phase1 t=0.474076 obj=5243316
+[mr_het_vrp_node-1] SEARCH phase1 t=0.474725 obj=5242906
+[mr_het_vrp_node-1] SEARCH phase1 t=0.475856 obj=5242904
+[mr_het_vrp_node-1] SEARCH phase1 t=0.47692 obj=5242854
+[mr_het_vrp_node-1] SEARCH phase1 t=0.477537 obj=5242800
+[mr_het_vrp_node-1] SEARCH phase1 t=0.479105 obj=5241795
+[mr_het_vrp_node-1] SEARCH phase1 t=0.479716 obj=5241212
+[mr_het_vrp_node-1] SEARCH phase1 t=0.480557 obj=5241114
+[mr_het_vrp_node-1] SEARCH phase1 t=0.481234 obj=5240878
+[mr_het_vrp_node-1] SEARCH phase1 t=0.482691 obj=5240663
+[mr_het_vrp_node-1] SEARCH phase1 t=0.488032 obj=5240644
+[mr_het_vrp_node-1] SEARCH phase1 t=0.489103 obj=5240098
+[mr_het_vrp_node-1] SEARCH phase1 t=0.489834 obj=5239640
+[mr_het_vrp_node-1] SEARCH phase1 t=0.490591 obj=5239635
+[mr_het_vrp_node-1] SEARCH phase1 t=0.492831 obj=5239580
+[mr_het_vrp_node-1] SEARCH phase1 t=0.49476 obj=5232031
+[mr_het_vrp_node-1] SEARCH phase1 t=0.495384 obj=5167375
+[mr_het_vrp_node-1] SEARCH phase1 t=0.501169 obj=5167175
+[mr_het_vrp_node-1] SEARCH phase1 t=0.508464 obj=5166596
+[mr_het_vrp_node-1] SEARCH phase1 t=0.508972 obj=5117033
+[mr_het_vrp_node-1] SEARCH phase1 t=0.510034 obj=5116414
+[mr_het_vrp_node-1] SEARCH phase1 t=0.513942 obj=5116212
+[mr_het_vrp_node-1] SEARCH phase1 t=0.52008 obj=5116200
+[mr_het_vrp_node-1] SEARCH phase1 t=0.529864 obj=5116005
+[mr_het_vrp_node-1] SEARCH phase1 t=0.535866 obj=5115986
+[mr_het_vrp_node-1] SEARCH phase1 t=0.537083 obj=5114684
+[mr_het_vrp_node-1] SEARCH phase1 t=0.540904 obj=5024331
+[mr_het_vrp_node-1] SEARCH phase1 t=0.541622 obj=5024310
+[mr_het_vrp_node-1] SEARCH phase1 t=0.547654 obj=5024110
+[mr_het_vrp_node-1] SEARCH phase1 t=0.554653 obj=5023531
+[mr_het_vrp_node-1] SEARCH phase1 t=0.555432 obj=5022719
+[mr_het_vrp_node-1] SEARCH phase1 t=0.55942 obj=5022717
+[mr_het_vrp_node-1] SEARCH phase1 t=0.560741 obj=5014443
+[mr_het_vrp_node-1] SEARCH phase1 t=0.563171 obj=5014233
+[mr_het_vrp_node-1] SEARCH phase1 t=0.56907 obj=5014232
+[mr_het_vrp_node-1] SEARCH phase1 t=0.571676 obj=5014041
+[mr_het_vrp_node-1] SEARCH phase1 t=0.576007 obj=5014022
+[mr_het_vrp_node-1] SEARCH phase1 t=0.587978 obj=5014020
+[mr_het_vrp_node-1] SEARCH phase1 t=0.593995 obj=5013839
+[mr_het_vrp_node-1] SEARCH phase1 t=0.627281 obj=5012372
+[mr_het_vrp_node-1] SEARCH phase1 t=0.628335 obj=5012034
+[mr_het_vrp_node-1] SEARCH phase1 t=0.66293 obj=5011944
+[mr_het_vrp_node-1] SEARCH phase1 t=0.704604 obj=4970216
+[mr_het_vrp_node-1] SEARCH phase1 t=0.71101 obj=4913246
+[mr_het_vrp_node-1] SEARCH phase1 t=0.714861 obj=4909665
+[mr_het_vrp_node-1] SEARCH phase1 t=0.716605 obj=4881261
+[mr_het_vrp_node-1] SEARCH phase1 t=0.720854 obj=4865587
+[mr_het_vrp_node-1] SEARCH phase1 t=0.723114 obj=4863891
+[mr_het_vrp_node-1] SEARCH phase1 t=0.723842 obj=4863629
+[mr_het_vrp_node-1] SEARCH phase1 t=0.72466 obj=4863583
+[mr_het_vrp_node-1] SEARCH phase1 t=0.725399 obj=4863531
+[mr_het_vrp_node-1] SEARCH phase1 t=0.726346 obj=4863325
+[mr_het_vrp_node-1] SEARCH phase1 t=0.727068 obj=4862999
+[mr_het_vrp_node-1] SEARCH phase1 t=0.728664 obj=4861213
+[mr_het_vrp_node-1] SEARCH phase1 t=0.72952 obj=4860805
+[mr_het_vrp_node-1] SEARCH phase1 t=0.730149 obj=4860543
+[mr_het_vrp_node-1] SEARCH phase1 t=0.730897 obj=4860479
+[mr_het_vrp_node-1] SEARCH phase1 t=0.731517 obj=4859391
+[mr_het_vrp_node-1] SEARCH phase1 t=0.73214 obj=4858969
+[mr_het_vrp_node-1] SEARCH phase1 t=0.734065 obj=4801363
+[mr_het_vrp_node-1] SEARCH phase1 t=0.73803 obj=4799562
+[mr_het_vrp_node-1] SEARCH phase1 t=0.744263 obj=4799424
+[mr_het_vrp_node-1] SEARCH phase1 t=0.745496 obj=4797702
+[mr_het_vrp_node-1] SEARCH phase1 t=0.746805 obj=4797612
+[mr_het_vrp_node-1] SEARCH phase1 t=0.747423 obj=4796572
+[mr_het_vrp_node-1] SEARCH phase1 t=0.748043 obj=4796528
+[mr_het_vrp_node-1] SEARCH phase1 t=0.749173 obj=4796440
+[mr_het_vrp_node-1] SEARCH phase1 t=0.750811 obj=4794610
+[mr_het_vrp_node-1] SEARCH phase1 t=0.757375 obj=4791891
+[mr_het_vrp_node-1] SEARCH phase1 t=0.759589 obj=4791659
+[mr_het_vrp_node-1] SEARCH phase1 t=0.760479 obj=4791613
+[mr_het_vrp_node-1] SEARCH phase1 t=0.76118 obj=4791579
+[mr_het_vrp_node-1] SEARCH phase1 t=0.769825 obj=4791573
+[mr_het_vrp_node-1] SEARCH phase1 t=0.770748 obj=4790221
+[mr_het_vrp_node-1] SEARCH phase1 t=0.77138 obj=4790133
+[mr_het_vrp_node-1] SEARCH phase1 t=0.779248 obj=4768481
+[mr_het_vrp_node-1] SEARCH phase1 t=0.781911 obj=4736981
+[mr_het_vrp_node-1] SEARCH phase1 t=0.783301 obj=4736071
+[mr_het_vrp_node-1] SEARCH phase1 t=0.785283 obj=4735959
+[mr_het_vrp_node-1] SEARCH phase1 t=0.789418 obj=4565575
+[mr_het_vrp_node-1] SEARCH phase1 t=0.791601 obj=4565487
+[mr_het_vrp_node-1] SEARCH phase1 t=0.835154 obj=4549630
+[mr_het_vrp_node-1] SEARCH phase1 t=0.835953 obj=4477415
+[mr_het_vrp_node-1] SEARCH phase1 t=0.836963 obj=4299756
+[mr_het_vrp_node-1] SEARCH phase1 t=0.837707 obj=4195928
+[mr_het_vrp_node-1] SEARCH phase1 t=0.838444 obj=4178556
+[mr_het_vrp_node-1] SEARCH phase1 t=0.839081 obj=4168153
+[mr_het_vrp_node-1] SEARCH phase1 t=0.839959 obj=4167501
+[mr_het_vrp_node-1] SEARCH phase1 t=0.840698 obj=4167089
+[mr_het_vrp_node-1] SEARCH phase1 t=0.841308 obj=4166909
+[mr_het_vrp_node-1] SEARCH phase1 t=0.841908 obj=4166907
+[mr_het_vrp_node-1] SEARCH phase1 t=0.843024 obj=4166749
+[mr_het_vrp_node-1] SEARCH phase1 t=0.843649 obj=4166479
+[mr_het_vrp_node-1] SEARCH phase1 t=0.844272 obj=4166167
+[mr_het_vrp_node-1] SEARCH phase1 t=0.844979 obj=4165633
+[mr_het_vrp_node-1] SEARCH phase1 t=0.84558 obj=4165565
+[mr_het_vrp_node-1] SEARCH phase1 t=0.846488 obj=4165549
+[mr_het_vrp_node-1] SEARCH phase1 t=0.847096 obj=4163637
+[mr_het_vrp_node-1] SEARCH phase1 t=0.847913 obj=4163177
+[mr_het_vrp_node-1] SEARCH phase1 t=0.848822 obj=4162837
+[mr_het_vrp_node-1] SEARCH phase1 t=0.849428 obj=4162783
+[mr_het_vrp_node-1] SEARCH phase1 t=0.850054 obj=4162487
+[mr_het_vrp_node-1] SEARCH phase1 t=0.851932 obj=4161578
+[mr_het_vrp_node-1] SEARCH phase1 t=0.852824 obj=4161302
+[mr_het_vrp_node-1] SEARCH phase1 t=0.85347 obj=4160616
+[mr_het_vrp_node-1] SEARCH phase1 t=0.854779 obj=4160450
+[mr_het_vrp_node-1] SEARCH phase1 t=0.856208 obj=4160062
+[mr_het_vrp_node-1] SEARCH phase1 t=0.861117 obj=4115016
+[mr_het_vrp_node-1] SEARCH phase1 t=0.864483 obj=4114210
+[mr_het_vrp_node-1] SEARCH phase1 t=0.866224 obj=4066841
+[mr_het_vrp_node-1] SEARCH phase1 t=0.880639 obj=4023411
+[mr_het_vrp_node-1] SEARCH phase1 t=0.88656 obj=4021208
+[mr_het_vrp_node-1] SEARCH phase1 t=0.89302 obj=4021186
+[mr_het_vrp_node-1] SEARCH phase1 t=0.894767 obj=4021184
+[mr_het_vrp_node-1] SEARCH phase1 t=0.910591 obj=4020902
+[mr_het_vrp_node-1] SEARCH phase1 t=0.912049 obj=4020880
+[mr_het_vrp_node-1] SEARCH phase1 t=0.915816 obj=4010578
+[mr_het_vrp_node-1] SEARCH phase1 t=0.916766 obj=3997953
+[mr_het_vrp_node-1] SEARCH phase1 t=0.917499 obj=3892890
+[mr_het_vrp_node-1] SEARCH phase1 t=0.918131 obj=3834727
+[mr_het_vrp_node-1] SEARCH phase1 t=0.918757 obj=3727889
+[mr_het_vrp_node-1] SEARCH phase1 t=0.920083 obj=3714952
+[mr_het_vrp_node-1] SEARCH phase1 t=0.920694 obj=3714158
+[mr_het_vrp_node-1] SEARCH phase1 t=0.921312 obj=3714039
+[mr_het_vrp_node-1] SEARCH phase1 t=0.922183 obj=3712670
+[mr_het_vrp_node-1] SEARCH phase1 t=0.923567 obj=3711752
+[mr_het_vrp_node-1] SEARCH phase1 t=0.927792 obj=3642891
+[mr_het_vrp_node-1] SEARCH phase1 t=0.928456 obj=3633397
+[mr_het_vrp_node-1] SEARCH phase1 t=0.929267 obj=3629585
+[mr_het_vrp_node-1] SEARCH phase1 t=0.929913 obj=3626839
+[mr_het_vrp_node-1] SEARCH phase1 t=0.930537 obj=3624889
+[mr_het_vrp_node-1] SEARCH phase1 t=0.93115 obj=3623391
+[mr_het_vrp_node-1] SEARCH phase1 t=0.931753 obj=3622087
+[mr_het_vrp_node-1] SEARCH phase1 t=0.933442 obj=3621508
+[mr_het_vrp_node-1] SEARCH phase1 t=0.934218 obj=3621436
+[mr_het_vrp_node-1] SEARCH phase1 t=0.934822 obj=3585227
+[mr_het_vrp_node-1] SEARCH phase1 t=0.936877 obj=3532539
+[mr_het_vrp_node-1] SEARCH phase1 t=0.940291 obj=3532507
+[mr_het_vrp_node-1] SEARCH phase1 t=0.947379 obj=3532437
+[mr_het_vrp_node-1] SEARCH phase1 t=0.958018 obj=3515368
+[mr_het_vrp_node-1] SEARCH phase1 t=0.958679 obj=3503450
+[mr_het_vrp_node-1] SEARCH phase1 t=0.959461 obj=3502101
+[mr_het_vrp_node-1] SEARCH phase1 t=0.961221 obj=3502080
+[mr_het_vrp_node-1] SEARCH phase1 t=0.961941 obj=3502028
+[mr_het_vrp_node-1] SEARCH phase1 t=0.963277 obj=3501494
+[mr_het_vrp_node-1] SEARCH phase1 t=0.969656 obj=3499388
+[mr_het_vrp_node-1] SEARCH phase1 t=0.970291 obj=3498436
+[mr_het_vrp_node-1] SEARCH phase1 t=0.970911 obj=3498322
+[mr_het_vrp_node-1] SEARCH phase1 t=0.971556 obj=3497562
+[mr_het_vrp_node-1] SEARCH phase1 t=0.976894 obj=3497052
+[mr_het_vrp_node-1] SEARCH phase1 t=0.980602 obj=3492908
+[mr_het_vrp_node-1] SEARCH phase1 t=0.98421 obj=3492724
+[mr_het_vrp_node-1] SEARCH phase1 t=0.991119 obj=3477994
+[mr_het_vrp_node-1] SEARCH phase1 t=0.993658 obj=3462157
+[mr_het_vrp_node-1] SEARCH phase1 t=0.999719 obj=3437856
+[mr_het_vrp_node-1] SEARCH phase1 t=1.00085 obj=3437850
+[mr_het_vrp_node-1] SEARCH phase1 t=1.00636 obj=3436780
+[mr_het_vrp_node-1] SEARCH phase1 t=1.00767 obj=3434181
+[mr_het_vrp_node-1] SEARCH phase1 t=1.00869 obj=3433743
+[mr_het_vrp_node-1] SEARCH phase1 t=1.01058 obj=3433705
+[mr_het_vrp_node-1] SEARCH phase1 t=1.01184 obj=3433126
+[mr_het_vrp_node-1] SEARCH phase1 t=1.01393 obj=3416334
+[mr_het_vrp_node-1] SEARCH phase1 t=1.01455 obj=3415871
+[mr_het_vrp_node-1] SEARCH phase1 t=1.01524 obj=3415474
+[mr_het_vrp_node-1] SEARCH phase1 t=1.01621 obj=3414376
+[mr_het_vrp_node-1] SEARCH phase1 t=1.01681 obj=3413124
+[mr_het_vrp_node-1] SEARCH phase1 t=1.01775 obj=3412824
+[mr_het_vrp_node-1] SEARCH phase1 t=1.02195 obj=3412818
+[mr_het_vrp_node-1] SEARCH phase1 t=1.02508 obj=3412268
+[mr_het_vrp_node-1] SEARCH phase1 t=1.02568 obj=3412256
+[mr_het_vrp_node-1] SEARCH phase1 t=1.03314 obj=3403014
+[mr_het_vrp_node-1] SEARCH phase1 t=1.04001 obj=3402993
+[mr_het_vrp_node-1] SEARCH phase1 t=1.04114 obj=3402304
+[mr_het_vrp_node-1] SEARCH phase1 t=1.04233 obj=3401890
+[mr_het_vrp_node-1] SEARCH phase1 t=1.04294 obj=3401086
+[mr_het_vrp_node-1] SEARCH phase1 t=1.04716 obj=3338025
+[mr_het_vrp_node-1] SEARCH phase1 t=1.04783 obj=3337374
+[mr_het_vrp_node-1] SEARCH phase1 t=1.05517 obj=3337366
+[mr_het_vrp_node-1] SEARCH phase1 t=1.06093 obj=3337278
+[mr_het_vrp_node-1] SEARCH phase1 t=1.06269 obj=3336804
+[mr_het_vrp_node-1] SEARCH phase1 t=1.06958 obj=3331794
+[mr_het_vrp_node-1] SEARCH phase1 t=1.07136 obj=3329174
+[mr_het_vrp_node-1] SEARCH phase1 t=1.07428 obj=3329085
+[mr_het_vrp_node-1] SEARCH phase1 t=1.07739 obj=3328602
+[mr_het_vrp_node-1] SEARCH phase1 t=1.07803 obj=3327750
+[mr_het_vrp_node-1] SEARCH phase1 t=1.08329 obj=3315756
+[mr_het_vrp_node-1] SEARCH phase1 t=1.08495 obj=3299164
+[mr_het_vrp_node-1] SEARCH phase1 t=1.08643 obj=3292240
+[mr_het_vrp_node-1] SEARCH phase1 t=1.08805 obj=3291338
+[mr_het_vrp_node-1] SEARCH phase1 t=1.0895 obj=3290548
+[mr_het_vrp_node-1] SEARCH phase1 t=1.09012 obj=3286710
+[mr_het_vrp_node-1] SEARCH phase1 t=1.09212 obj=3273530
+[mr_het_vrp_node-1] SEARCH phase1 t=1.09437 obj=3273476
+[mr_het_vrp_node-1] SEARCH phase1 t=1.09725 obj=3232195
+[mr_het_vrp_node-1] SEARCH phase1 t=1.10152 obj=3232051
+[mr_het_vrp_node-1] SEARCH phase1 t=1.1024 obj=3231595
+[mr_het_vrp_node-1] SEARCH phase1 t=1.10589 obj=3231211
+[mr_het_vrp_node-1] SEARCH phase1 t=1.11516 obj=3222506
+[mr_het_vrp_node-1] SEARCH phase1 t=1.11656 obj=3222414
+[mr_het_vrp_node-1] SEARCH phase1 t=1.11719 obj=3220771
+[mr_het_vrp_node-1] SEARCH phase1 t=1.11811 obj=3220597
+[mr_het_vrp_node-1] SEARCH phase1 t=1.12127 obj=3220056
+[mr_het_vrp_node-1] SEARCH phase1 t=1.12453 obj=3219598
+[mr_het_vrp_node-1] SEARCH phase1 t=1.1275 obj=3219570
+[mr_het_vrp_node-1] SEARCH phase1 t=1.1296 obj=3214216
+[mr_het_vrp_node-1] SEARCH phase1 t=1.13028 obj=3202612
+[mr_het_vrp_node-1] SEARCH phase1 t=1.13186 obj=3202492
+[mr_het_vrp_node-1] SEARCH phase1 t=1.13248 obj=3186635
+[mr_het_vrp_node-1] SEARCH phase1 t=1.14354 obj=3186631
+[mr_het_vrp_node-1] SEARCH phase1 t=1.15809 obj=3186518
+[mr_het_vrp_node-1] SEARCH phase1 t=1.1598 obj=3186050
+[mr_het_vrp_node-1] SEARCH phase1 t=1.16101 obj=3185097
+[mr_het_vrp_node-1] SEARCH phase1 t=1.16576 obj=3173011
+[mr_het_vrp_node-1] SEARCH phase1 t=1.18326 obj=3158082
+[mr_het_vrp_node-1] SEARCH phase1 t=1.1848 obj=3156770
+[mr_het_vrp_node-1] SEARCH phase1 t=1.18851 obj=3156083
+[mr_het_vrp_node-1] SEARCH phase1 t=1.19128 obj=3155725
+[mr_het_vrp_node-1] SEARCH phase1 t=1.19193 obj=3155149
+[mr_het_vrp_node-1] SEARCH phase1 t=1.19544 obj=3155121
+[mr_het_vrp_node-1] SEARCH phase1 t=1.20085 obj=3153381
+[mr_het_vrp_node-1] SEARCH phase1 t=1.20179 obj=3151505
+[mr_het_vrp_node-1] SEARCH phase1 t=1.20286 obj=3151459
+[mr_het_vrp_node-1] SEARCH phase1 t=1.20637 obj=3151365
+[mr_het_vrp_node-1] SEARCH phase1 t=1.21445 obj=3151169
+[mr_het_vrp_node-1] SEARCH phase1 t=1.21569 obj=3149519
+[mr_het_vrp_node-1] SEARCH phase1 t=1.21725 obj=3149485
+[mr_het_vrp_node-1] SEARCH phase1 t=1.21789 obj=3149407
+[mr_het_vrp_node-1] SEARCH phase1 t=1.21853 obj=3149293
+[mr_het_vrp_node-1] SEARCH phase1 t=1.22065 obj=3148992
+[mr_het_vrp_node-1] SEARCH phase1 t=1.22179 obj=3147853
+[mr_het_vrp_node-1] SEARCH phase1 t=1.2266 obj=3147688
+[mr_het_vrp_node-1] SEARCH phase1 t=1.22874 obj=3146729
+[mr_het_vrp_node-1] SEARCH phase1 t=1.23071 obj=3144911
+[mr_het_vrp_node-1] SEARCH phase1 t=1.23165 obj=3138345
+[mr_het_vrp_node-1] SEARCH phase1 t=1.23773 obj=3136686
+[mr_het_vrp_node-1] SEARCH phase1 t=1.24138 obj=3135294
+[mr_het_vrp_node-1] SEARCH phase1 t=1.24773 obj=3131658
+[mr_het_vrp_node-1] SEARCH phase1 t=1.24919 obj=3131054
+[mr_het_vrp_node-1] SEARCH phase1 t=1.25245 obj=3130772
+[mr_het_vrp_node-1] SEARCH phase1 t=1.25768 obj=3129636
+[mr_het_vrp_node-1] SEARCH phase1 t=1.25908 obj=3128983
+[mr_het_vrp_node-1] SEARCH phase1 t=1.26105 obj=3128963
+[mr_het_vrp_node-1] SEARCH phase1 t=1.26197 obj=3128844
+[mr_het_vrp_node-1] SEARCH phase1 t=1.26343 obj=3128082
+[mr_het_vrp_node-1] SEARCH phase1 t=1.27137 obj=3127988
+[mr_het_vrp_node-1] SEARCH phase1 t=1.27386 obj=3127922
+[mr_het_vrp_node-1] SEARCH phase1 t=1.27915 obj=3127920
+[mr_het_vrp_node-1] SEARCH phase1 t=1.28055 obj=3127889
+[mr_het_vrp_node-1] SEARCH phase1 t=1.28126 obj=3127004
+[mr_het_vrp_node-1] SEARCH phase1 t=1.29479 obj=3126684
+[mr_het_vrp_node-1] SEARCH phase1 t=1.30012 obj=3125685
+[mr_het_vrp_node-1] SEARCH phase1 t=1.31276 obj=3125261
+[mr_het_vrp_node-1] SEARCH phase1 t=1.3193 obj=3125253
+[mr_het_vrp_node-1] SEARCH phase1 t=1.32845 obj=3125227
+[mr_het_vrp_node-1] SEARCH phase1 t=1.3321 obj=3124037
+[mr_het_vrp_node-1] SEARCH phase1 t=1.3332 obj=3123528
+[mr_het_vrp_node-1] SEARCH phase1 t=1.34549 obj=3115837
+[mr_het_vrp_node-1] SEARCH phase1 t=1.34614 obj=3114769
+[mr_het_vrp_node-1] SEARCH phase1 t=1.34675 obj=3114487
+[mr_het_vrp_node-1] SEARCH phase1 t=1.35028 obj=3114479
+[mr_het_vrp_node-1] SEARCH phase1 t=1.35284 obj=3114313
+[mr_het_vrp_node-1] SEARCH phase1 t=1.35376 obj=3113883
+[mr_het_vrp_node-1] SEARCH phase1 t=1.36071 obj=3113642
+[mr_het_vrp_node-1] SEARCH phase1 t=1.36966 obj=3113098
+[mr_het_vrp_node-1] SEARCH phase1 t=1.37136 obj=3112984
+[mr_het_vrp_node-1] SEARCH phase1 t=1.37198 obj=3112404
+[mr_het_vrp_node-1] SEARCH phase1 t=1.37406 obj=3069822
+[mr_het_vrp_node-1] SEARCH phase1 t=1.37468 obj=3069820
+[mr_het_vrp_node-1] SEARCH phase1 t=1.37956 obj=3063731
+[mr_het_vrp_node-1] SEARCH phase1 t=1.383 obj=3063675
+[mr_het_vrp_node-1] SEARCH phase1 t=1.39071 obj=3062503
+[mr_het_vrp_node-1] SEARCH phase1 t=1.39139 obj=3060497
+[mr_het_vrp_node-1] SEARCH phase1 t=1.39685 obj=3060477
+[mr_het_vrp_node-1] SEARCH phase1 t=1.42324 obj=3059063
+[mr_het_vrp_node-1] SEARCH phase1 t=1.42396 obj=3058867
+[mr_het_vrp_node-1] SEARCH phase1 t=1.5232 obj=3058212
+[mr_het_vrp_node-1] SEARCH phase1 t=1.52404 obj=3055210
+[mr_het_vrp_node-1] SEARCH phase1 t=1.54297 obj=3036298
+[mr_het_vrp_node-1] SEARCH phase1 t=1.55377 obj=3035078
+[mr_het_vrp_node-1] SEARCH phase1 t=1.57004 obj=3035068
+[mr_het_vrp_node-1] SEARCH phase1 t=1.57938 obj=3034364
+[mr_het_vrp_node-1] SEARCH phase1 t=1.58471 obj=3028044
+[mr_het_vrp_node-1] SEARCH phase1 t=1.58537 obj=3027502
+[mr_het_vrp_node-1] SEARCH phase1 t=1.58719 obj=3027474
+[mr_het_vrp_node-1] SEARCH phase1 t=1.58785 obj=3027310
+[mr_het_vrp_node-1] SEARCH phase1 t=1.58934 obj=3027112
+[mr_het_vrp_node-1] SEARCH phase1 t=1.59364 obj=3027110
+[mr_het_vrp_node-1] SEARCH phase1 t=1.59426 obj=3026430
+[mr_het_vrp_node-1] SEARCH phase1 t=1.60532 obj=3026002
+[mr_het_vrp_node-1] SEARCH phase1 t=1.60826 obj=3025702
+[mr_het_vrp_node-1] SEARCH phase1 t=1.61261 obj=3025688
+[mr_het_vrp_node-1] SEARCH phase1 t=1.61326 obj=3024402
+[mr_het_vrp_node-1] SEARCH phase1 t=1.61387 obj=3023946
+[mr_het_vrp_node-1] SEARCH phase1 t=1.61448 obj=3022904
+[mr_het_vrp_node-1] SEARCH phase1 t=1.61508 obj=3021798
+[mr_het_vrp_node-1] SEARCH phase1 t=1.6162 obj=3020778
+[mr_het_vrp_node-1] SEARCH phase1 t=1.61681 obj=3020368
+[mr_het_vrp_node-1] SEARCH phase1 t=1.61769 obj=3020164
+[mr_het_vrp_node-1] SEARCH phase1 t=1.61844 obj=3019280
+[mr_het_vrp_node-1] SEARCH phase1 t=1.62801 obj=3019008
+[mr_het_vrp_node-1] SEARCH phase1 t=1.63339 obj=3005888
+[mr_het_vrp_node-1] SEARCH phase1 t=1.63979 obj=3005006
+[mr_het_vrp_node-1] SEARCH phase1 t=1.64353 obj=3004998
+[mr_het_vrp_node-1] SEARCH phase1 t=1.64927 obj=3004798
+[mr_het_vrp_node-1] SEARCH phase1 t=1.65255 obj=3002252
+[mr_het_vrp_node-1] SEARCH phase1 t=1.65496 obj=3002106
+[mr_het_vrp_node-1] SEARCH phase1 t=1.66074 obj=3002104
+[mr_het_vrp_node-1] SEARCH phase1 t=1.66725 obj=3001361
+[mr_het_vrp_node-1] SEARCH phase1 t=1.6707 obj=2976074
+[mr_het_vrp_node-1] SEARCH phase1 t=1.67175 obj=2973979
+[mr_het_vrp_node-1] SEARCH phase1 t=1.67507 obj=2973773
+[mr_het_vrp_node-1] SEARCH phase1 t=1.67624 obj=2973159
+[mr_het_vrp_node-1] SEARCH phase1 t=1.67747 obj=2973113
+[mr_het_vrp_node-1] SEARCH phase1 t=1.68216 obj=2969010
+[mr_het_vrp_node-1] SEARCH phase1 t=1.68486 obj=2969004
+[mr_het_vrp_node-1] SEARCH phase1 t=1.68856 obj=2966810
+[mr_het_vrp_node-1] SEARCH phase1 t=1.69494 obj=2966608
+[mr_het_vrp_node-1] SEARCH phase1 t=1.69998 obj=2966161
+[mr_het_vrp_node-1] SEARCH phase1 t=1.70088 obj=2965856
+[mr_het_vrp_node-1] SEARCH phase1 t=1.70457 obj=2965836
+[mr_het_vrp_node-1] SEARCH phase1 t=1.71398 obj=2941528
+[mr_het_vrp_node-1] SEARCH phase1 t=1.71551 obj=2941526
+[mr_het_vrp_node-1] SEARCH phase1 t=1.72587 obj=2941496
+[mr_het_vrp_node-1] SEARCH phase1 t=1.72964 obj=2941350
+[mr_het_vrp_node-1] SEARCH phase1 t=1.73026 obj=2941330
+[mr_het_vrp_node-1] SEARCH phase1 t=1.73222 obj=2941246
+[mr_het_vrp_node-1] SEARCH phase1 t=1.73421 obj=2941110
+[mr_het_vrp_node-1] SEARCH phase1 t=1.74316 obj=2938192
+[mr_het_vrp_node-1] SEARCH phase1 t=1.74687 obj=2938161
+[mr_het_vrp_node-1] SEARCH phase1 t=1.74962 obj=2921281
+[mr_het_vrp_node-1] SEARCH phase1 t=1.75086 obj=2921149
+[mr_het_vrp_node-1] SEARCH phase1 t=1.76934 obj=2920060
+[mr_het_vrp_node-1] SEARCH phase1 t=1.77788 obj=2916672
+[mr_het_vrp_node-1] SEARCH phase1 t=1.78185 obj=2916592
+[mr_het_vrp_node-1] SEARCH phase1 t=1.80753 obj=2908804
+[mr_het_vrp_node-1] SEARCH phase1 t=1.8082 obj=2908798
+[mr_het_vrp_node-1] SEARCH phase1 t=1.81838 obj=2908740
+[mr_het_vrp_node-1] SEARCH phase1 t=1.84709 obj=2903938
+[mr_het_vrp_node-1] SEARCH phase1 t=1.84931 obj=2902454
+[mr_het_vrp_node-1] SEARCH phase1 t=1.85092 obj=2864808
+[mr_het_vrp_node-1] SEARCH phase1 t=1.85821 obj=2864726
+[mr_het_vrp_node-1] SEARCH phase1 t=1.8593 obj=2864650
+[mr_het_vrp_node-1] SEARCH phase1 t=1.86294 obj=2814016
+[mr_het_vrp_node-1] SEARCH phase1 t=1.87913 obj=2813992
+[mr_het_vrp_node-1] SEARCH phase1 t=1.88007 obj=2813472
+[mr_het_vrp_node-1] SEARCH phase1 t=1.88154 obj=2813000
+[mr_het_vrp_node-1] SEARCH phase1 t=1.88877 obj=2800694
+[mr_het_vrp_node-1] SEARCH phase1 t=1.89235 obj=2800096
+[mr_het_vrp_node-1] SEARCH phase1 t=1.89296 obj=2799708
+[mr_het_vrp_node-1] SEARCH phase1 t=1.89358 obj=2798906
+[mr_het_vrp_node-1] SEARCH phase1 t=1.8981 obj=2783078
+[mr_het_vrp_node-1] SEARCH phase1 t=1.90018 obj=2782480
+[mr_het_vrp_node-1] SEARCH phase1 t=1.90079 obj=2773268
+[mr_het_vrp_node-1] SEARCH phase1 t=1.90142 obj=2773266
+[mr_het_vrp_node-1] SEARCH phase1 t=1.96676 obj=2772882
+[mr_het_vrp_node-1] SEARCH phase1 t=1.97102 obj=2772496
+[mr_het_vrp_node-1] SEARCH phase1 t=1.9754 obj=2772236
+[mr_het_vrp_node-1] SEARCH phase1 t=1.98476 obj=2748919
+[mr_het_vrp_node-1] SEARCH phase1 t=1.99021 obj=2747189
+[mr_het_vrp_node-1] SEARCH phase1 t=1.99862 obj=2746917
+[mr_het_vrp_node-1] SEARCH phase1 t=1.99961 obj=2746915
+[mr_het_vrp_node-1] SEARCH phase1 t=2.00362 obj=2746861
+[mr_het_vrp_node-1] SEARCH phase1 t=2.11129 obj=2746631
+[mr_het_vrp_node-1] SEARCH phase1 t=2.13267 obj=2739761
+[mr_het_vrp_node-1] SEARCH phase1 t=2.13566 obj=2739587
+[mr_het_vrp_node-1] SEARCH phase1 t=2.1513 obj=2739405
+[mr_het_vrp_node-1] SEARCH phase1 t=2.1693 obj=2737985
+[mr_het_vrp_node-1] SEARCH phase1 t=2.17217 obj=2736043
+[mr_het_vrp_node-1] SEARCH phase1 t=17.1106 obj=2735735
+[mr_het_vrp_node-1] SEARCH phase1 t=17.1143 obj=2735733
+[mr_het_vrp_node-1] SEARCH phase1 t=17.1168 obj=2735613
+[mr_het_vrp_node-1] SEARCH phase1 t=17.134 obj=2735533
+[mr_het_vrp_node-1] SEARCH phase1 t=26.6862 obj=2729487
+[mr_het_vrp_node-1] SEARCH phase1 t=26.6895 obj=2721757
+[mr_het_vrp_node-1] SEARCH phase1 t=26.6976 obj=2721377
+[mr_het_vrp_node-1] SEARCH phase1 t=26.6984 obj=2720961
+[mr_het_vrp_node-1] SEARCH phase1 t=26.7118 obj=2713525
+[mr_het_vrp_node-1] SEARCH phase1 t=26.7173 obj=2713453
+[mr_het_vrp_node-1] SEARCH phase1 t=26.7278 obj=2713299
+[mr_het_vrp_node-1] SEARCH phase1 t=26.732 obj=2712641
+[mr_het_vrp_node-1] SEARCH phase1 t=26.7339 obj=2710635
+[mr_het_vrp_node-1] SEARCH phase1 t=26.7434 obj=2710535
+[mr_het_vrp_node-1] SEARCH phase1 t=26.7539 obj=2710515
+[mr_het_vrp_node-1] SEARCH phase1 t=26.7664 obj=2710401
+[mr_het_vrp_node-1] SEARCH phase1 t=26.7751 obj=2709101
+[mr_het_vrp_node-1] SEARCH phase1 t=26.7966 obj=2706109
+[mr_het_vrp_node-1] SEARCH phase1 t=26.8225 obj=2705897
+[mr_het_vrp_node-1] SEARCH phase1 t=26.8234 obj=2705827
+[mr_het_vrp_node-1] SEARCH phase1 t=26.8241 obj=2705709
+[mr_het_vrp_node-1] SEARCH phase1 t=26.8288 obj=2705707
+[mr_het_vrp_node-1] SEARCH phase1 t=26.8735 obj=2705701
+[mr_het_vrp_node-1] SEARCH phase1 t=26.9528 obj=2705185
+[mr_het_vrp_node-1] SEARCH phase1 t=26.9537 obj=2704897
+[mr_het_vrp_node-1] SEARCH phase1 t=26.9712 obj=2704709
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0075 obj=2703627
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0133 obj=2703557
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0138 obj=2703439
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0267 obj=2702805
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0287 obj=2698583
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0343 obj=2696081
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0386 obj=2694361
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0489 obj=2694205
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0496 obj=2693771
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0528 obj=2693117
+[mr_het_vrp_node-1] SEARCH phase1 t=27.0636 obj=2693115
+[mr_het_vrp_node-1] SEARCH phase1 t=27.1081 obj=2692819
+[mr_het_vrp_node-1] SEARCH phase1 t=27.1261 obj=2692817
+[mr_het_vrp_node-1] SEARCH phase1 t=27.1274 obj=2692815
+[mr_het_vrp_node-1] SEARCH phase1 t=27.2214 obj=2692807
+[mr_het_vrp_node-1] SEARCH phase1 t=27.2229 obj=2692805
+[mr_het_vrp_node-1] SEARCH phase1 t=27.2625 obj=2692803
+[mr_het_vrp_node-1] BUDGET phase 1 (soft budgets): max excess over a budget 0 %
+[mr_het_vrp_node-1] BUDGET phase 2: 59.9989 s
+[mr_het_vrp_node-1] SEARCH phase2 t=0.00118646 obj=2692803
+[mr_het_vrp_node-1] SEARCH phase2 t=2.04447 obj=2692031
+[mr_het_vrp_node-1] SEARCH phase2 t=2.06836 obj=2691743
+[mr_het_vrp_node-1] SEARCH phase2 t=2.15955 obj=2691741
+[mr_het_vrp_node-1] SEARCH phase2 t=2.16658 obj=2691469
+[mr_het_vrp_node-1] SEARCH phase2 t=2.17266 obj=2691467
+[mr_het_vrp_node-1] SEARCH phase2 t=2.17719 obj=2691465
+[mr_het_vrp_node-1] SEARCH phase2 t=2.20638 obj=2691463
+[mr_het_vrp_node-1] SEARCH phase2 t=2.71183 obj=2687262
+[mr_het_vrp_node-1] SEARCH phase2 t=2.71273 obj=2683549
+[mr_het_vrp_node-1] SEARCH phase2 t=2.71377 obj=2683545
+[mr_het_vrp_node-1] SEARCH phase2 t=2.72188 obj=2682781
+[mr_het_vrp_node-1] SEARCH phase2 t=2.73442 obj=2682715
+[mr_het_vrp_node-1] SEARCH phase2 t=2.73705 obj=2681067
+[mr_het_vrp_node-1] SEARCH phase2 t=2.74999 obj=2667987
+[mr_het_vrp_node-1] SEARCH phase2 t=2.75112 obj=2667931
+[mr_het_vrp_node-1] SEARCH phase2 t=2.75726 obj=2667875
+[mr_het_vrp_node-1] SEARCH phase2 t=2.76332 obj=2667388
+[mr_het_vrp_node-1] SEARCH phase2 t=2.7659 obj=2666946
+[mr_het_vrp_node-1] SEARCH phase2 t=2.76788 obj=2666944
+[mr_het_vrp_node-1] SEARCH phase2 t=2.76857 obj=2666254
+[mr_het_vrp_node-1] SEARCH phase2 t=2.81021 obj=2665616
+[mr_het_vrp_node-1] SEARCH phase2 t=2.8528 obj=2665098
+[mr_het_vrp_node-1] SEARCH phase2 t=2.85497 obj=2664694
+[mr_het_vrp_node-1] SEARCH phase2 t=2.85568 obj=2659326
+[mr_het_vrp_node-1] SEARCH phase2 t=2.86098 obj=2651711
+[mr_het_vrp_node-1] SEARCH phase2 t=2.86432 obj=2651677
+[mr_het_vrp_node-1] SEARCH phase2 t=2.87922 obj=2651203
+[mr_het_vrp_node-1] SEARCH phase2 t=2.88974 obj=2651109
+[mr_het_vrp_node-1] SEARCH phase2 t=2.89841 obj=2650990
+[mr_het_vrp_node-1] SEARCH phase2 t=2.91105 obj=2650822
+[mr_het_vrp_node-1] SEARCH phase2 t=2.91185 obj=2650762
+[mr_het_vrp_node-1] SEARCH phase2 t=2.91926 obj=2650760
+[mr_het_vrp_node-1] SEARCH phase2 t=2.94009 obj=2650626
+[mr_het_vrp_node-1] SEARCH phase2 t=3.20519 obj=2650624
+[mr_het_vrp_node-1] SEARCH phase2 t=11.2042 obj=2641044
+[mr_het_vrp_node-1] SEARCH phase2 t=11.2054 obj=2640040
+[mr_het_vrp_node-1] SEARCH phase2 t=11.209 obj=2640038
+[mr_het_vrp_node-1] SEARCH phase2 t=11.222 obj=2638656
+[mr_het_vrp_node-1] SEARCH phase2 t=11.2252 obj=2638076
+[mr_het_vrp_node-1] SEARCH phase2 t=11.2259 obj=2636176
+[mr_het_vrp_node-1] SEARCH phase2 t=11.2336 obj=2636156
+[mr_het_vrp_node-1] SEARCH phase2 t=11.2468 obj=2634065
+[mr_het_vrp_node-1] SEARCH phase2 t=11.3029 obj=2634061
+[mr_het_vrp_node-1] SEARCH phase2 t=35.0362 obj=2632289
+[mr_het_vrp_node-1] SEARCH phase2 t=35.0417 obj=2632287
+[mr_het_vrp_node-1] SEARCH phase2 t=35.0932 obj=2632281
+[mr_het_vrp_node-1] SEARCH phase2 t=35.0944 obj=2631845
+[mr_het_vrp_node-1] SEARCH phase2 t=35.1015 obj=2631793
+[mr_het_vrp_node-1] SEARCH phase2 t=35.1029 obj=2631753
+[mr_het_vrp_node-1] BUDGET vehicle 0: time 51.26 / 164.591 s, P_success 0.906537 >= 0.9
+[mr_het_vrp_node-1] BUDGET vehicle 1: time 66.27 / 164.591 s, P_success 0.999667 >= 0.9
+[mr_het_vrp_node-1] BUDGET vehicle 2: time 66.31 / 164.591 s, P_success 0.999671 >= 0.9
+[mr_het_vrp_node-1] BUDGET vehicle 3: time 66.26 / 164.591 s, P_success 0.999667 >= 0.9
+[mr_het_vrp_node-1] BUDGET vehicle 4: time 64.71 / 164.591 s, P_success 0.999677 >= 0.9
+[mr_het_vrp_node-1] BUDGET vehicle 5: time 66.12 / 164.591 s, P_success 0.999668 >= 0.9
+[mr_het_vrp_node-1] WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988280   30125 vrpsolver.cpp:483] Route for Vehicle 0:
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988352   30125 vrpsolver.cpp:496] 0 -> 5 -> 13 -> 26 -> 34 -> 31 -> 19 -> 30 -> 47 -> 76 -> 96 -> 101 -> 100 -> 98 -> 104 -> 102 -> 53 -> 17 -> 27 -> 28 -> 41 -> 45 -> 33 -> 0
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988356   30125 vrpsolver.cpp:497] Cost of the route: 24453m
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988360   30125 vrpsolver.cpp:483] Route for Vehicle 1:
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988363   30125 vrpsolver.cpp:496] 0 -> 55 -> 64 -> 77 -> 91 -> 93 -> 99 -> 106 -> 108 -> 103 -> 109 -> 105 -> 107 -> 97 -> 92 -> 86 -> 0
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988365   30125 vrpsolver.cpp:497] Cost of the route: 24830m
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988367   30125 vrpsolver.cpp:483] Route for Vehicle 2:
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988370   30125 vrpsolver.cpp:496] 0 -> 1 -> 3 -> 6 -> 2 -> 9 -> 15 -> 18 -> 10 -> 4 -> 11 -> 16 -> 7 -> 12 -> 20 -> 37 -> 49 -> 51 -> 62 -> 74 -> 83 -> 95 -> 0
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988371   30125 vrpsolver.cpp:497] Cost of the route: 24816m
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988372   30125 vrpsolver.cpp:483] Route for Vehicle 3:
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988375   30125 vrpsolver.cpp:496] 0 -> 25 -> 63 -> 82 -> 85 -> 88 -> 89 -> 90 -> 80 -> 84 -> 94 -> 87 -> 79 -> 70 -> 81 -> 0
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988376   30125 vrpsolver.cpp:497] Cost of the route: 24838m
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988378   30125 vrpsolver.cpp:483] Route for Vehicle 4:
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988381   30125 vrpsolver.cpp:496] 0 -> 65 -> 75 -> 78 -> 61 -> 54 -> 46 -> 35 -> 21 -> 8 -> 14 -> 22 -> 40 -> 24 -> 36 -> 38 -> 23 -> 0
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988382   30125 vrpsolver.cpp:497] Cost of the route: 24246m
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988383   30125 vrpsolver.cpp:483] Route for Vehicle 5:
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988386   30125 vrpsolver.cpp:496] 0 -> 43 -> 58 -> 59 -> 60 -> 66 -> 69 -> 71 -> 72 -> 67 -> 68 -> 56 -> 48 -> 44 -> 32 -> 29 -> 39 -> 42 -> 50 -> 52 -> 57 -> 73 -> 0
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988388   30125 vrpsolver.cpp:497] Cost of the route: 24770m
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988389   30125 vrpsolver.cpp:500] Total cost of all routes: 147953m
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988391   30125 vrpsolver.cpp:501] 
+[mr_het_vrp_node-1] I0000 00:00:1796213175.988393   30125 vrpsolver.cpp:502] Problem solved in 60001ms
+[mr_het_vrp_node-1] [INFO] [1796213175.988855970] [mr_het_vrp_node]: RISKCHECK vehicle 0 (AERIAL): Lambda in the hazard matrix 0.09812, along the route 0.09812 (P 0.0935 vs 0.0935); 14 of 22 arcs reversed; worst arc 19->30 differs by 0.00000
+[mr_het_vrp_node-1] [INFO] [1796213175.988934840] [mr_het_vrp_node]: RISKCHECK vehicle 1 (GROUND): Lambda in the hazard matrix 0.00033, along the route 0.00033 (P 0.0003 vs 0.0003); 10 of 15 arcs reversed; worst arc 55->64 differs by 0.00000
+[mr_het_vrp_node-1] [INFO] [1796213175.988976610] [mr_het_vrp_node]: RISKCHECK vehicle 2 (GROUND): Lambda in the hazard matrix 0.00033, along the route 0.00033 (P 0.0003 vs 0.0003); 17 of 21 arcs reversed; worst arc 15->18 differs by 0.00000
+[mr_het_vrp_node-1] [INFO] [1796213175.989019560] [mr_het_vrp_node]: RISKCHECK vehicle 3 (GROUND): Lambda in the hazard matrix 0.00033, along the route 0.00033 (P 0.0003 vs 0.0003); 10 of 14 arcs reversed; worst arc 90->80 differs by 0.00000
+[mr_het_vrp_node-1] [INFO] [1796213175.989062680] [mr_het_vrp_node]: RISKCHECK vehicle 4 (GROUND): Lambda in the hazard matrix 0.00032, along the route 0.00032 (P 0.0003 vs 0.0003); 8 of 16 arcs reversed; worst arc 78->61 differs by 0.00000
+[mr_het_vrp_node-1] [INFO] [1796213175.989104660] [mr_het_vrp_node]: RISKCHECK vehicle 5 (GROUND): Lambda in the hazard matrix 0.00033, along the route 0.00033 (P 0.0003 vs 0.0003); 15 of 21 arcs reversed; worst arc 60->66 differs by 0.00000
+[mr_het_vrp_node-1] [INFO] [1796213176.071674345] [mr_het_vrp_node]: RISKCHECK direction (AERIAL): 5995 pairs, 2185 differ by > 1 %, max |fwd - rev| 0.00872, mean 0.001245 (mean Lambda 0.154173)
+[mr_het_vrp_node-1] [INFO] [1796213176.136223590] [mr_het_vrp_node]: RISKCHECK direction (GROUND): 5995 pairs, 226 differ by > 1 %, max |fwd - rev| 0.00250, mean 0.000208 (mean Lambda 0.102711)
+[mr_het_vrp_node-1] Finish computing edge. Publishing and saving results...
+[mr_het_vrp_node-1] [INFO] [1796213176.137453282] [mr_het_vrp_node]: [maxSpan_het_two] agent 1 (AERIAL): dist 51.12 m, time 51.12 s, P_trav 0.0000, P_coll 0.0935 | difficult terrain 34.08 m, clearance min 0.550 m / mean 1.258 m, dist clearance<0.250 m: 0.00 m, <0.500 m: 0.00 m
+[mr_het_vrp_node-1] [INFO] [1796213176.137561032] [mr_het_vrp_node]: [maxSpan_het_two] agent 2 (GROUND): dist 33.09 m, time 66.19 s, P_trav 0.0003, P_coll 0.0000 | difficult terrain 0.00 m, clearance min 0.400 m / mean 1.268 m, dist clearance<0.250 m: 0.00 m, <0.500 m: 1.52 m
+[mr_het_vrp_node-1] [INFO] [1796213176.137573842] [mr_het_vrp_node]: [maxSpan_het_two] agent 3 (GROUND): dist 33.09 m, time 66.17 s, P_trav 0.0003, P_coll 0.0000 | difficult terrain 0.00 m, clearance min 0.375 m / mean 0.898 m, dist clearance<0.250 m: 0.00 m, <0.500 m: 6.02 m
+[mr_het_vrp_node-1] [INFO] [1796213176.137584332] [mr_het_vrp_node]: [maxSpan_het_two] agent 4 (GROUND): dist 33.10 m, time 66.21 s, P_trav 0.0003, P_coll 0.0000 | difficult terrain 0.00 m, clearance min 0.375 m / mean 1.005 m, dist clearance<0.250 m: 0.00 m, <0.500 m: 2.33 m
+[mr_het_vrp_node-1] [INFO] [1796213176.137593692] [mr_het_vrp_node]: [maxSpan_het_two] agent 5 (GROUND): dist 32.32 m, time 64.64 s, P_trav 0.0003, P_coll 0.0000 | difficult terrain 0.00 m, clearance min 0.350 m / mean 1.275 m, dist clearance<0.250 m: 0.00 m, <0.500 m: 1.27 m
+[mr_het_vrp_node-1] [INFO] [1796213176.137603782] [mr_het_vrp_node]: [maxSpan_het_two] agent 6 (GROUND): dist 33.02 m, time 66.04 s, P_trav 0.0003, P_coll 0.0000 | difficult terrain 0.00 m, clearance min 0.450 m / mean 0.982 m, dist clearance<0.250 m: 0.00 m, <0.500 m: 1.38 m
+[mr_het_vrp_node-1] [INFO] [1796213176.137610762] [mr_het_vrp_node]: Logged results for experiment 1796213053495942558 to /root/results/revision/paper_main2/team_sweep_s3/results.csv
+[mr_het_vrp_node-1] [INFO] [1796213176.137678872] [mr_het_vrp_node]: [maxSpan_het_two] TEAM (5G,1A) worst case: max dist 51.12 m, max time 66.21 s, max P_trav 0.0003, max P_coll 0.0935 | GROUND max difficult terrain 0.00 m | AERIAL min clearance 0.550 m, min mean clearance 1.258 m, max dist clearance<0.250 m: 0.00 m, <0.500 m: 0.00 m. Logged to /root/results/revision/paper_main2/team_sweep_s3/results_team.csv
+[mr_het_vrp_node-1] [INFO] [1796213176.137867453] [mr_het_vrp_node]: Publishing VRP solution to topic /vrp_sol
+[mr_het_vrp_node-1] [INFO] [1796213176.138529094] [mr_het_vrp_node]: Finished experiments
+[mr_het_vrp_node-1] Finished exp, writing paths
+[mr_het_vrp_node-1] Finished exp, publishing
+[INFO] [mr_het_vrp_node-1]: process has finished cleanly [pid 30125]
+[INFO] [launch]: process[mr_het_vrp_node-1] was required: shutting down launched system
+[INFO] [mr_het_map_node-2]: sending signal 'SIGINT' to process[mr_het_map_node-2]
+[mr_het_map_node-2] [INFO] [1796213176.352619772] [rclcpp]: signal_handler(signum=2)
+[INFO] [mr_het_map_node-2]: process has finished cleanly [pid 30126]

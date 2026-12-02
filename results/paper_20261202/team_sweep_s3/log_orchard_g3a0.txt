@@ -1,0 +1,83 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-02-12-02-49-333570-fox-26805
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [mr_het_vrp_node-1]: process started with pid [26808]
+[INFO] [mr_het_map_node-2]: process started with pid [26809]
+[mr_het_map_node-2] [INFO] [1796212969.454043587] [mr_het_map_node]: Loading map from file: /root/choral_ws/src/mr_het_coord/maps/orchard.pgm
+[mr_het_map_node-2] Opening file: /root/choral_ws/src/mr_het_coord/maps/orchard.pgm
+[mr_het_map_node-2] Width: 977, Height: 527
+[mr_het_map_node-2] Width m: 24.425, Height m: 13.175
+[mr_het_vrp_node-1] [WARN] [1796212969.463430282] [mr_het_vrp_node]: solver_seconds overridden to 120
+[mr_het_vrp_node-1] [INFO] [1796212969.465651358] [mr_het_vrp_node]: ------------------VRP Node Parameters-----------------
+[mr_het_vrp_node-1] [INFO] [1796212969.465658538] [mr_het_vrp_node]: Num vehicles: 3
+[mr_het_vrp_node-1] [INFO] [1796212969.465662318] [mr_het_vrp_node]: Velocities: 
+[mr_het_vrp_node-1] [INFO] [1796212969.465665328] [mr_het_vrp_node]: 0.50 
+[mr_het_vrp_node-1] [INFO] [1796212969.465669538] [mr_het_vrp_node]: 0.50 
+[mr_het_vrp_node-1] [INFO] [1796212969.465672578] [mr_het_vrp_node]: 0.50 
+[mr_het_vrp_node-1] [INFO] [1796212969.465675408] [mr_het_vrp_node]: Agent types: 
+[mr_het_vrp_node-1] [INFO] [1796212969.465679718] [mr_het_vrp_node]: 1 
+[mr_het_vrp_node-1] [INFO] [1796212969.465682758] [mr_het_vrp_node]: 1 
+[mr_het_vrp_node-1] [INFO] [1796212969.465685348] [mr_het_vrp_node]: 1 
+[mr_het_vrp_node-1] [INFO] [1796212969.465687968] [mr_het_vrp_node]: Step size: 0.50
+[mr_het_vrp_node-1] [INFO] [1796212969.465691148] [mr_het_vrp_node]: Path sample step: 0.000 m (0: map resolution)
+[mr_het_vrp_node-1] [INFO] [1796212969.465694458] [mr_het_vrp_node]: Safety distance: 0.40
+[mr_het_vrp_node-1] [INFO] [1796212969.465697558] [mr_het_vrp_node]: Map name: orchard
+[mr_het_vrp_node-1] [INFO] [1796212969.465700528] [mr_het_vrp_node]: Paths filename: none
+[mr_het_vrp_node-1] [INFO] [1796212969.465703278] [mr_het_vrp_node]: Results path: /root/results/revision/paper_main2/team_sweep_s3/
+[mr_het_vrp_node-1] [INFO] [1796212969.465706128] [mr_het_vrp_node]: Tasks filename: none
+[mr_het_vrp_node-1] [INFO] [1796212969.465710328] [mr_het_vrp_node]: Depot position: 
+[mr_het_vrp_node-1] [INFO] [1796212969.465712978] [mr_het_vrp_node]: None
+[mr_het_vrp_node-1] [INFO] [1796212969.465715738] [mr_het_vrp_node]: Cost scaling: 3.00
+[mr_het_vrp_node-1] [INFO] [1796212969.465718738] [mr_het_vrp_node]: Lambda good trav: 0.00
+[mr_het_vrp_node-1] [INFO] [1796212969.465721938] [mr_het_vrp_node]: Lambda bad trav: 0.05
+[mr_het_vrp_node-1] [INFO] [1796212969.465724918] [mr_het_vrp_node]: Gamma collision: 10.00
+[mr_het_vrp_node-1] [INFO] [1796212969.465728448] [mr_het_vrp_node]: D_05 collision: 0.25
+[mr_het_vrp_node-1] [INFO] [1796212969.465731378] [mr_het_vrp_node]: Eval clearance thresholds: 0.250, 0.500 m
+[mr_het_vrp_node-1] [INFO] [1796212969.465734748] [mr_het_vrp_node]: Solver seconds: 120
+[mr_het_vrp_node-1] [INFO] [1796212969.465739368] [mr_het_vrp_node]: -----------------------------------------------------
+[mr_het_vrp_node-1] [INFO] [1796212969.465742628] [mr_het_vrp_node]: Random seed: 42
+[mr_het_vrp_node-1] [INFO] [1796212969.465855308] [mr_het_vrp_node]: Saved run configuration to /root/results/revision/paper_main2/team_sweep_s3/config_orchard_3agents_1796212969465742468.json
+[mr_het_vrp_node-1] [INFO] [1796212969.471614384] [mr_het_vrp_node]: Waiting for map to be published on /grid_map_out
+[mr_het_map_node-2] SDF computed!
+[mr_het_map_node-2] [INFO] [1796212969.481724050] [mr_het_map_node]: Map size: 977x527
+[mr_het_vrp_node-1] [INFO] [1796212969.971811853] [mr_het_vrp_node]: Waiting for map to be published on /grid_map_out
+[mr_het_vrp_node-1] [INFO] [1796212970.472625731] [mr_het_vrp_node]: Waiting for map to be published on /grid_map_out
+[mr_het_vrp_node-1] [INFO] [1796212970.973100878] [mr_het_vrp_node]: Waiting for map to be published on /grid_map_out
+[mr_het_vrp_node-1] [INFO] [1796212970.973805750] [mr_het_vrp_node]: Map received
+[mr_het_vrp_node-1] SDF computed!
+[mr_het_vrp_node-1] [INFO] [1796212971.485498014] [mr_het_vrp_node]: Found 110 tasks
+[mr_het_vrp_node-1] [INFO] [1796212971.485829915] [mr_het_vrp_node]: Running PRM
+[mr_het_vrp_node-1] Checking connected components
+[mr_het_vrp_node-1] Found 1 components.
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] Start in obstacle!
+[mr_het_vrp_node-1] [INFO] [1796212971.580406923] [mr_het_vrp_node]: TIMING prm_ms 94.462 (110 tasks with depot)
+[mr_het_vrp_node-1] [INFO] [1796212971.580750394] [mr_het_vrp_node]: Accident integrals sampled every 0.025 m
+[mr_het_vrp_node-1] [INFO] [1796212971.580760504] [mr_het_vrp_node]: Generating paths
+[mr_het_vrp_node-1] Start distances
+[mr_het_vrp_node-1] [INFO] [1796212971.767101343] [mr_het_vrp_node]: TIMING dist_ms 186.336
+[mr_het_vrp_node-1] [WARN] [1796212971.767599485] [mr_het_vrp_node]: Time taken for computing paths: 186 ms
+[mr_het_vrp_node-1] [WARN] [1796212971.767722195] [mr_het_vrp_node]: Saving path to file: /root/mr_het_ws/paths/orchard.json
+[mr_het_vrp_node-1] [INFO] [1796212971.791518607] [mr_het_vrp_node]: Running EXP: hetVRP
+[mr_het_vrp_node-1] [INFO] [1796212971.928297847] [mr_het_vrp_node]: TIMING het_cost_ms 133.584
+[mr_het_vrp_node-1] VRP with het:
+[mr_het_vrp_node-1] [INFO] [1796212971.928825508] [mr_het_vrp_node]: TIMING hazard_ms 0.092
+[mr_het_vrp_node-1] Max Span with budgets (two)
+[mr_het_vrp_node-1] Automatic time budget: nearest-neighbour tour 192.022 m, balanced time 128.015 s, slack 3
+[mr_het_vrp_node-1] Vehicle 0: time budget 384.045 s (automatic), min success probability 0.9
+[mr_het_vrp_node-1] Vehicle 1: time budget 384.045 s (automatic), min success probability 0.9
+[mr_het_vrp_node-1] Vehicle 2: time budget 384.045 s (automatic), min success probability 0.9
+[mr_het_vrp_node-1] BUDGET lower bound: the team needs at least 0.724136 time budgets and 8.47274 risk budgets (it has 3)
+[mr_het_vrp_node-1] BUDGET reachability: 3 tasks cannot be reached within the budgets of any vehicle (e.g. task 104 needs at least 1.21105 budgets)
+[mr_het_vrp_node-1] No solution satisfies the budgets (mode two)! Proven infeasible by reachability
+[mr_het_vrp_node-1] [INFO] [1796212972.009315679] [mr_het_vrp_node]: RISKCHECK direction (AERIAL): 5995 pairs, 2185 differ by > 1 %, max |fwd - rev| 0.00872, mean 0.001245 (mean Lambda 0.154173)
+[mr_het_vrp_node-1] [INFO] [1796212972.070910330] [mr_het_vrp_node]: RISKCHECK direction (GROUND): 5995 pairs, 226 differ by > 1 %, max |fwd - rev| 0.00250, mean 0.000208 (mean Lambda 0.102711)
+[mr_het_vrp_node-1] No solution found for VRP!
+[mr_het_vrp_node-1] [INFO] [1796212972.071784113] [mr_het_vrp_node]: Finished experiments
+[INFO] [mr_het_vrp_node-1]: process has finished cleanly [pid 26808]
+[INFO] [launch]: process[mr_het_vrp_node-1] was required: shutting down launched system
+[INFO] [mr_het_map_node-2]: sending signal 'SIGINT' to process[mr_het_map_node-2]
+[mr_het_map_node-2] [INFO] [1796212972.282223934] [rclcpp]: signal_handler(signum=2)
+[INFO] [mr_het_map_node-2]: process has finished cleanly [pid 26809]

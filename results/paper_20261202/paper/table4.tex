@@ -1,0 +1,23 @@
+\begin{table}[!t]
+\color{blue} % Revision: new table
+\centering
+\caption{\changes{Mission time $T$ and worst-case accident probability $P$ of our method under different accident rates. Default: the rates of \reftab{tab:virtual_results}, $\lambda_{\text{trav}} = \SI{0.05}{\per\meter}$ on difficult terrain for the ground robots and $d_{0.5} = \SI{0.25}{\meter}$ for the aerial robots ($\SI{0.4}{\meter}$ in the Cave). Param.: the parameters changed with respect to the default, $\lambda_{\text{trav}}$ in $\si{\per\meter}$ and $d_{0.5}$ in $\si{\meter}$ ($0.5$ and $\SI{0.8}{\meter}$ in the Cave). inf.: no route set satisfies the budgets of the team.}}
+\label{tab:accident_rates}
+\setlength{\tabcolsep}{2pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+Param. & Team & \multicolumn{2}{c}{Forest} & \multicolumn{2}{c}{Orchard} & \multicolumn{2}{c}{Park} & \multicolumn{2}{c}{Cave} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(lr){9-10}
+ & & T [s] & $P$ & T [s] & $P$ & T [s] & $P$ & T [s] & $P$ \\
+\midrule
+Default & 2G, 2A & 68 & 0.10 & 76 & 0.09 & 116 & 0.08 & 1112 & 0.03 \\
+$\lambda_{\text{trav}}{=}5$ & 2G, 2A & 68 & 0.02 & 75 & 0.10 & 133 & 0.08 & 1167 & 0.04 \\
+$\lambda_{\text{trav}}{=}5$ & 2G & \multicolumn{2}{c}{inf.} & \multicolumn{2}{c}{inf.} & \multicolumn{2}{c}{inf.} & \multicolumn{2}{c}{inf.} \\
+\begin{tabular}[c]{@{}l@{}}$\lambda_{\text{trav}}{=}0.01$\\ $d_{0.5}{=}0.5$\end{tabular} & 2G, 2A & 66 & 0.07 & \multicolumn{2}{c}{inf.} & 161 & 0.10 & \multicolumn{2}{c}{inf.} \\
+$d_{0.5}{=}0.5$ & 2A & \multicolumn{2}{c}{inf.} & \multicolumn{2}{c}{inf.} & \multicolumn{2}{c}{inf.} & \multicolumn{2}{c}{inf.} \\
+\begin{tabular}[c]{@{}l@{}}$\lambda_{\text{trav}}{=}5$\\ $d_{0.5}{=}0.5$\end{tabular} & 2G, 2A & \multicolumn{2}{c}{inf.} & \multicolumn{2}{c}{inf.} & \multicolumn{2}{c}{inf.} & \multicolumn{2}{c}{inf.} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

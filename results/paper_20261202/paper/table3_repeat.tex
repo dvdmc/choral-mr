@@ -1,0 +1,48 @@
+\begin{table*}[!t]
+\color{blue} % Revision: new table
+\centering
+\caption{Results for the virtual experiments using different Ground (G) and Aerial (A) robot team compositions. Worst-case (maximum) team performance is reported. \textbf{Homogeneous (Hom.)} is the standard method used in the literature for multi-robot routing and coordination~\changes{\cite{david2022sweep, zhou2023racer, hardouin2023centdec, xu2025efficient}}\changes{, which treats all robots as identical and uses distance as the only cost}. \textbf{Heterogeneous (Het.)} corresponds to our proposed planning\changes{, with platform-specific time and safety costs. Het.\ (vel.) only considers the velocity of each platform, i.e., the platform-specific time costs without the safety costs. The last four columns only depend on the geometry of the routes and on the map: the distance travelled by the ground robots over difficult terrain, and the minimum clearance, the mean clearance, and the distance travelled closer than $2d_{0.5}$ to obstacles by the aerial robots. The best value of each team is shown in bold}.}
+\label{tab:virtual_results}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllcccccccc@{}}
+\toprule
+ & & & \multicolumn{4}{c}{Efficiency and accident probability} & \multicolumn{4}{c}{\changes{Route geometry}} \\
+\cmidrule(lr){4-7} \cmidrule(l){8-11}
+Map & Team & Method & Distance [m] $\downarrow$ & Time [s] $\downarrow$ & \begin{tabular}[c]{@{}c@{}}Trav. acc.\\ prob. $\downarrow$\end{tabular} & \begin{tabular}[c]{@{}c@{}}Coll. acc.\\ prob. $\downarrow$\end{tabular} & \begin{tabular}[c]{@{}c@{}}\changes{G difficult}\\ \changes{terrain [m]} $\downarrow$\end{tabular} & \begin{tabular}[c]{@{}c@{}}\changes{A min.}\\ \changes{clearance [m]} $\uparrow$\end{tabular} & \begin{tabular}[c]{@{}c@{}}\changes{A mean}\\ \changes{clearance [m]} $\uparrow$\end{tabular} & \begin{tabular}[c]{@{}c@{}}\changes{A dist.}\\ \changes{$<2d_{0.5}$ [m]} $\downarrow$\end{tabular} \\
+\midrule
+\multirow{6}{*}{\rotatebox[origin=c]{90}{Forest}} & \multirow{3}{*}{G, A} & Hom. & \textbf{80} & 160 & 0.16 & 0.37 & 3.5 & 0.40 & 1.69 & 2.9 \\
+ &  & Het.\ (vel.) & 106 & \textbf{106} & 0.53 & 0.49 & 15.0 & 0.40 & 1.59 & 4.8 \\
+ &  & \textbf{Het. (ours)} & 113 & 113 & \textbf{0.07} & \textbf{0.03} & \textbf{1.5} & \textbf{0.63} & \textbf{1.86} & \textbf{0.0} \\
+\cmidrule{2-11}
+ & \multirow{3}{*}{2G, 2A} & Hom. & \textbf{45} & 90 & 0.24 & 0.24 & 5.6 & 0.43 & 1.51 & 1.9 \\
+ &  & Het.\ (vel.) & 60 & \textbf{60} & 0.27 & 0.37 & 6.2 & 0.40 & 1.59 & 3.6 \\
+ &  & \textbf{Het. (ours)} & 66 & 68 & \textbf{0.10} & \textbf{0.02} & \textbf{2.0} & \textbf{0.63} & \textbf{1.72} & \textbf{0.0} \\
+\midrule
+\multirow{6}{*}{\rotatebox[origin=c]{90}{Orchard}} & \multirow{3}{*}{G, A} & Hom. & \textbf{86} & 172 & 0.61 & 0.67 & 18.7 & 0.40 & 1.06 & 4.5 \\
+ &  & Het.\ (vel.) & 111 & \textbf{111} & 0.56 & 0.84 & 16.6 & 0.35 & 1.07 & 8.6 \\
+ &  & \textbf{Het. (ours)} & 141 & 156 & \textbf{0.00} & \textbf{0.10} & \textbf{0.0} & \textbf{0.55} & \textbf{1.38} & \textbf{0.0} \\
+\cmidrule{2-11}
+ & \multirow{3}{*}{2G, 2A} & Hom. & \textbf{43} & 86 & 0.40 & 0.62 & 10.4 & 0.38 & 0.93 & 5.1 \\
+ &  & Het.\ (vel.) & 58 & \textbf{58} & 0.38 & 0.71 & 9.6 & 0.35 & 0.95 & 5.7 \\
+ &  & \textbf{Het. (ours)} & 64 & 76 & \textbf{0.00} & \textbf{0.09} & \textbf{0.0} & \textbf{0.55} & \textbf{1.24} & \textbf{0.0} \\
+\midrule
+\multirow{6}{*}{\rotatebox[origin=c]{90}{Park}} & \multirow{3}{*}{G, A} & Hom. & \textbf{150} & 299 & 0.84 & 0.48 & 37.2 & 0.40 & 1.64 & 0.6 \\
+ &  & Het.\ (vel.) & 204 & \textbf{204} & 0.45 & 0.44 & 12.0 & 0.40 & 1.63 & 0.3 \\
+ &  & \textbf{Het. (ours)} & 262 & 266 & \textbf{0.05} & \textbf{0.09} & \textbf{1.1} & \textbf{0.70} & \textbf{1.66} & \textbf{0.0} \\
+\cmidrule{2-11}
+ & \multirow{3}{*}{2G, 2A} & Hom. & \textbf{75} & 151 & 0.61 & 0.34 & 18.9 & 0.40 & 1.51 & 0.4 \\
+ &  & Het.\ (vel.) & 104 & \textbf{104} & 0.52 & 0.43 & 14.6 & 0.40 & 1.52 & 0.6 \\
+ &  & \textbf{Het. (ours)} & 116 & 116 & \textbf{0.08} & \textbf{0.04} & \textbf{1.7} & \textbf{0.70} & \textbf{1.66} & \textbf{0.0} \\
+\midrule
+\multirow{6}{*}{\rotatebox[origin=c]{90}{Cave}} & \multirow{3}{*}{G, A} & Hom. & \textbf{1320} & 2639 & 1.00 & 0.73 & 155.1 & 0.30 & 3.63 & 4.8 \\
+ &  & Het.\ (vel.) & 1865 & \textbf{1865} & 1.00 & 0.66 & 168.5 & 0.60 & 3.39 & 6.5 \\
+ &  & \textbf{Het. (ours)} & 2042 & 2109 & \textbf{0.01} & \textbf{0.06} & \textbf{0.0} & \textbf{0.90} & \textbf{3.69} & \textbf{0.0} \\
+\cmidrule{2-11}
+ & \multirow{3}{*}{2G, 2A} & Hom. & \textbf{661} & 1322 & 0.93 & 0.60 & 54.4 & 0.30 & 2.99 & 2.4 \\
+ &  & Het.\ (vel.) & 947 & \textbf{947} & 0.96 & 0.56 & 62.1 & 0.30 & 3.33 & 3.6 \\
+ &  & \textbf{Het. (ours)} & 1056 & 1094 & \textbf{0.01} & \textbf{0.04} & \textbf{0.0} & \textbf{0.90} & \textbf{3.59} & \textbf{0.0} \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

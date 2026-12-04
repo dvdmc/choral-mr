@@ -535,10 +535,11 @@ void VRPSolver::hazardMatrices(
                                  std::to_string(i) + " and " +
                                  std::to_string(j));
       }
+      // Rounded up, so the integer risk budget implies P_success >= p_min
       double const rate_aerial = rates.aerial[i][j];
       double const rate_ground = rates.ground[i][j];
-      aerial[i][j] = std::llround(rate_aerial * HAZARD_SCALING);
-      ground[i][j] = std::llround(rate_ground * HAZARD_SCALING);
+      aerial[i][j] = (int64_t)std::ceil(rate_aerial * HAZARD_SCALING);
+      ground[i][j] = (int64_t)std::ceil(rate_ground * HAZARD_SCALING);
     }
   }
   hazard_matrices.assign(num_vehicles, {});
@@ -650,7 +651,8 @@ std::vector<std::vector<int64_t>> VRPSolver::solveWithBudgets(
   }
 
   // Budget dimensions and their capacities per vehicle
-  // The integer time transits are rounded up and the capacities down.
+  // The integer transits are rounded up and the capacities down, so the
+  // integer constraints imply the real ones.
   std::vector<std::string> const budget_dims{"Time", "Risk"};
   std::vector<int64_t> time_caps(num_vehicles), risk_caps(num_vehicles);
   for (int k = 0; k < num_vehicles; ++k) {

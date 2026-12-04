@@ -366,10 +366,11 @@ std::vector<std::vector<int>> SemanticMap::generate2DGridMap(
     int prev_value = matrix[grid_coord_y][grid_coord_x];
     if (coord.z > coord_z_th && cell.occ_prob_log > options_.occupancy_threshold_log) {
       matrix[grid_coord_y][grid_coord_x] = OCCUPIED_VALUE;
-    } else if (is_problematic && prev_value != OCCUPIED_VALUE) {
-      matrix[grid_coord_y][grid_coord_x] = PROBLEMATIC_VALUE;
-    } else if (is_task && prev_value != OCCUPIED_VALUE && prev_value != PROBLEMATIC_VALUE) {
+    } else if (is_task && prev_value != OCCUPIED_VALUE) {
+      // Precedence: obstacle > task > traversability > free
       matrix[grid_coord_y][grid_coord_x] = TASK_VALUE;
+    } else if (is_problematic && prev_value != OCCUPIED_VALUE && prev_value != TASK_VALUE) {
+      matrix[grid_coord_y][grid_coord_x] = PROBLEMATIC_VALUE;
     } else if (
         prev_value != OCCUPIED_VALUE && prev_value != PROBLEMATIC_VALUE &&
         prev_value != TASK_VALUE) {

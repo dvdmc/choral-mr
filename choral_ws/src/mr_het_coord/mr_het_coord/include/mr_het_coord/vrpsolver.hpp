@@ -113,7 +113,7 @@ class VRPSolver {
 
   /**
    * @brief Integrated accident rate Lambda_ij of every path, per vehicle,
-   * scaled by HAZARD_SCALING, from accumulatedRateMatrices.
+   * scaled by HAZARD_SCALING (rounded up), from accumulatedRateMatrices.
    * Returning to the depot is free.
    */
   void hazardMatrices(

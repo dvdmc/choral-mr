@@ -7,7 +7,7 @@
   <img src="media/vision.png" alt="Main image" height="250">
 </p>
 
-This repository includes te code for the paper _"CHORAL: Traversal-Aware Planning for Safe and Efficient Heterogeneous Multi-Robot Routing"_ under review for IEEE Robotics & Automation Letters.
+This repository includes the code for the paper _"CHORAL: Traversal-Aware Planning for Safe and Efficient Heterogeneous Multi-Robot Routing"_ under review in Robotics and Autonomous Systems.
 
 The system is composed of: a heterogeneous planning, routing and coordination module; modules for metric-semantic map construction, and the individual robot navigation modules for conducting the mission. The system is fully containerized to allow easy deployment in a general and practical manner. This repository allows the execution of all the software components to further validate our contributions, and provide instructions and deployment configurations for the hardware components, which we believe will be useful for multi-robot deployment settings. 
 
@@ -18,11 +18,12 @@ This repository contains:
 - `docker_gs/` folder including the ground station Dockerfile.
 - `docker_tb2/`folder including the Turtlebot Dockerfile and the ROS 2 packages `tb2_system` and `optitrack_pose_broadcaster` required to run navigation on the ground robot.
 - `docker_as2/` folder including the Surveyor Dockerfile and the ROS 2 package `as2_system` required to run navigation on the surveyor drone.
-- `bags`, `maps`, and `results` are empty folers to map volumes inside the ground station Docker to collect persistent data.
+- `bags`, `maps`, and `results` are folders mapped as volumes inside the ground station Docker to collect persistent data. `results/paper_20261202/` holds the results of the virtual experiments of the paper.
+- `paper/` scripts to run the virtual experiments of the paper and generate its tables and figures (see `paper/README.md`), with the analysis scripts in `analysis/`.
 - `choral_ws` workspace including different packages used in the ground station. Specifically:
   - `sensors_tools` our package used for semantic inference on images. It is a general module including bridges for simulators, datasets and ROS 2, multiple semantic inference methods (e.g. `Trident` and `NARADIO` used in the paper), and a general interface for initializing configurations.
   - `Bloomxai` our 3D semantic voxel-based map package.
-  - `mr_het_coord` the planning and coordination package implementing our heterogeneous VRP formulation, the cost computation, PRM construction, and nodes for coordination of the system.
+  - `mr_het_coord` the planning and coordination package implementing our heterogeneous VRP formulation, the cost computation, PRM construction, and nodes for coordination of the system (see [Planner](#planner)).
 
 ## Installation
 
@@ -91,7 +92,7 @@ tmuxinator start -p launch-gs_virtual.yaml
 ros2 launch mr_het_coord_ros mr_coord_virtual.launch num_agents:=2 map:=forest
 ```
 
-You can modify the number of agents to 1 and 4. Other numbers require creating specific config files in `choral_ws/src/mr_het_coord/mr_het_coord_ros/config`. You can also specify other map names. Furthermore, you can check `choral_ws/src/mr_het_coord/maps/edits` to create your own maps.
+You can set `num_agents` to 1, 2 or 4, or to `g<G>a<A>` for a team of G ground and A aerial robots (0 to 6 each). Other teams require creating specific config files in `choral_ws/src/mr_het_coord/mr_het_coord_ros/config`. You can also specify other map names. Furthermore, you can check `choral_ws/src/mr_het_coord/maps/edits` to create your own maps. The launch arguments are described in `mr_coord_virtual.launch`; the main ones are `budget_mode` (`two` or `none`), `min_success_prob` and `time_budget_slack`.
 
 To shut everything down, you can use:
 
@@ -100,6 +101,21 @@ To shut everything down, you can use:
 exit
 docker compose down
 ```
+
+## Planner
+
+The planner (`mr_het_coord`, ROS 2 node `mr_het_vrp_node`) builds a PRM over the map, computes the paths between all tasks with A*, and solves a heterogeneous vehicle routing problem with OR-Tools:
+- **Costs.** The accident rate of each robot type (difficult terrain for ground robots, clearance to obstacles for aerial robots) is integrated along every path, per direction of travel, sampled at the map resolution. It gives the safety cost of each arc and its integrated hazard.
+- **Objective.** Weighted sum of travel time and safety cost, with a min-max term over the robots.
+- **Budgets per robot.** A time budget and a risk budget R = -ln(p_min), so each route completes without accident with probability at least p_min. The time budget is computed from the length of a nearest-neighbour tour through all tasks, split among the robots in proportion to their velocities, times a slack s (`time_budget_slack`, default 3.0). The hazard is rounded up and the budgets down when converted to integers, so an integer solution satisfies the real budgets.
+- **Infeasibility checks.** Before solving, the planner proves that no route set satisfies the budgets when a task cannot be reached from the depot within the budgets of any robot, or when more tasks than robots are pairwise in conflict (no robot can visit both tasks of a pair within its budgets). It also logs a lower bound on the time and risk budgets that the tasks need.
+- **Two-phase search.** The first phase solves the model with the budgets as penalized soft bounds (half of the time limit, at most `phase1_max_seconds`), so the search finds a route set within the budgets; the second phase continues from it with hard budgets.
+
+The node writes the routes of each method (`plan_hom.json`, `plan_het_two.json`), the per-robot and team results (`results.csv`, `results_team.csv`) and the resolved parameters of the run (`config_*.json`) to `results_path`.
+
+## Reproducing the paper experiments
+
+See `paper/README.md`. The results of the paper are in `results/paper_20261202/`; `bash paper/make_outputs.bash results/paper_20261202` regenerates the tables and figures from them.
 
 ## Real robots deployment
 
